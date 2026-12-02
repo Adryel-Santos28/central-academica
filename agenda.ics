@@ -1,30 +1,11 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Central Acadêmica//PT-BR//PT
+PRODID:-//Central Academica//Painel//PT-BR
 CALSCALE:GREGORIAN
-METHOD:PUBLISH
 X-WR-CALNAME:Central Acadêmica
 BEGIN:VEVENT
-UID:vb3cbskrovg8jfs0q0ou53k4uk@central-academica
-DTSTAMP:20261201T183549Z
-DTSTART:20261201T220000Z
-DTEND:20261201T224500Z
-SUMMARY:Post 13 — Respondendo os comentários mais pedidos
-DESCRIPTION:Conteúdo pedido pela audiência. Gancho: leia o comentário real na tela.\n\nPostar no Instagram Reels\, TikTok e YouTube Shorts no mesmo dia.\nResponder comentários nos primeiros 30 minutos.\nAnotar no fim: retenção nos 3 primeiros segundos\, salvamentos e compartilhamentos.
-URL:https://www.google.com/calendar/event?eid=dmIzY2Jza3Jvdmc4amZzMHEwb3U1M2s0dWsgYWRyeWVsZG9zc2FudG9zZGVhYnJldUBt
-END:VEVENT
-BEGIN:VEVENT
-UID:_eph36or2edln4rrmcss6kpjj61oj0rrl6kpmmd3ldd066pbeehp62r1dc5hm2p35dlkm6o8@central-academica
-DTSTAMP:20261201T183549Z
-DTSTART:20261201T220500Z
-DTEND:20261201T225000Z
-SUMMARY:Post 13 — Respondendo os comentários mais pedidos
-DESCRIPTION:Conteúdo pedido pela audiência. Gancho: leia o comentário real na tela.
-URL:https://www.google.com/calendar/event?eid=X2VwaDM2b3IyZWRsbjRycm1jc3M2a3BqajYxb2owcnJsNmtwbW1kM2xkZDA2NnBiZWVocDYycjFkYzVobTJwMzVkbGttNm84IGFkcnllbGRvc3NhbnRvc2RlYWJyZXVAbQ
-END:VEVENT
-BEGIN:VEVENT
 UID:cvhm7gh397d7o9qnjbtqbesaeo@central-academica
-DTSTAMP:20261201T183549Z
+DTSTAMP:20261202T183351Z
 DTSTART:20261202T220000Z
 DTEND:20261202T224500Z
 SUMMARY:Post 14 — Fechamento: o que funcionou e o que cortar
@@ -33,7 +14,7 @@ URL:https://www.google.com/calendar/event?eid=Y3ZobTdnaDM5N2Q3bzlxbmpidHFiZXNhZW
 END:VEVENT
 BEGIN:VEVENT
 UID:_cdr6gr9nctk36e9ncgrmuebhdpl64t3hc9in6ob5dt066pbeehp62r1dc5hm2p35dlkm6o8@central-academica
-DTSTAMP:20261201T183549Z
+DTSTAMP:20261202T183351Z
 DTSTART:20261202T220500Z
 DTEND:20261202T225000Z
 SUMMARY:Post 14 — Fechamento: o que funcionou e o que cortar
