@@ -1395,7 +1395,7 @@
     "faltas": "Nenhuma falta registrada",
     "desempenho": "Sem dados para o gráfico",
     "calendario": "Sem eventos de aula publicados",
-    "avisoConsulta": "Portal não atualizado em 01/12/2026: ERR_TUNNEL_CONNECTION_FAILED no navegador; nenhuma nota, falta, hora ou comprovante foi inferido."
+    "avisoConsulta": "Consulta não concluída em 02/12/2026: a página de login do Portal do Aluno abriu no navegador, mas os controles não puderam ser acessados para preencher usuário e senha. Notas, faltas, calendário e desempenho permanecem com a última leitura de 19/11/2026; não foram inferidos dados."
   },
   "financeiroPastas": {
     "pastaPrincipal": {
