@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "04/12/2026 15:36",
+  "atualizadoEm": "05/12/2026 15:33",
   "curso": {
     "instituicao": "UNIFEB",
     "curso": "Odontologia",
@@ -108,7 +108,7 @@
         },
         {
           "nome": "02 — DOCUMENTOS DE MATRÍCULA",
-          "arquivos": 0,
+          "arquivos": 2,
           "link": "https://drive.google.com/drive/folders/1KZwMoO52f1D4B3t1cJS0EuXk1HUw6q16"
         },
         {
@@ -2149,7 +2149,7 @@
     "faltas": "Nenhuma falta registrada",
     "desempenho": "Sem dados para o gráfico",
     "calendario": "Sem eventos de aula publicados",
-    "statusLeitura": "Pendente: corpore.feb.br está disponível apenas em HTTP/porta 80; rede do sandbox permite somente HTTPS/443. Sem nova leitura, notas e faltas mantidas sem alteração.",
+    "statusLeitura": "Pendente: leitura não atualizada em 05/12/2026 15:33; corpore.feb.br usa HTTP/porta 80, bloqueado pela rede do sandbox (apenas HTTPS/443). Última leitura bem-sucedida preservada; notas e faltas sem alteração.",
     "ultimaLeituraBemSucedida": "19/11/2026 01:04"
   },
   "financeiroPastas": {
@@ -2383,6 +2383,6 @@
       "obs": "Pago adiantado em 26/10/2026 no crédito (Getnet). Recibo guardado no Drive."
     }
   ],
-  "agendaAtualizadaEm": "04/12/2026 15:36",
-  "agendaFonte": "Google Agenda consultada em 04/12/2026 15:36; API retornou zero eventos nos próximos 90 dias. Eventos publicados e agenda.ics preservados."
+  "agendaAtualizadaEm": "05/12/2026 15:33",
+  "agendaFonte": "Google Agenda consultada em 05/12/2026 15:33 (America/Sao_Paulo); API retornou zero eventos nos próximos 90 dias. Eventos acadêmicos publicados e agenda.ics existentes preservados."
 }
