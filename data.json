@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "05/12/2026 15:33",
+  "atualizadoEm": "06/12/2026 15:34",
   "curso": {
     "instituicao": "UNIFEB",
     "curso": "Odontologia",
@@ -48,412 +48,11 @@
   ],
   "areas": [
     {
-      "nome": "00 — CENTRAL ACADÊMICA",
-      "arquivos": 11,
-      "subpastas": 8,
-      "link": "https://drive.google.com/drive/folders/1XlVO3ZAezJC59w5T07H2mXWr4Cf42CQH",
-      "pastas": [
-        {
-          "nome": "01 — PAINEL ACADÊMICO",
-          "arquivos": 2,
-          "link": "https://drive.google.com/drive/folders/1TquWpkkIFBEoXRsk0jMgbl2HZXHRxA3J"
-        },
-        {
-          "nome": "02 — CALENDÁRIO ACADÊMICO",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/1WpilgMkg2a5eYg_wpNY69UIG2PCyXLRP"
-        },
-        {
-          "nome": "02 — CONTATOS E CANAIS OFICIAIS",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/17eTlinYJ3VkvUh_6oPJkMzUeZd1cONzC"
-        },
-        {
-          "nome": "03 — HORÁRIOS",
-          "arquivos": 1,
-          "link": "https://drive.google.com/drive/folders/1wojtGdIULzohF9MLjpiNQbJcmO5c3SuW"
-        },
-        {
-          "nome": "04 — CENTRAL DE ATIVIDADES",
-          "arquivos": 1,
-          "link": "https://drive.google.com/drive/folders/1ZcEnLMcJCHDypkbf-aO7fwwhI9dj1uKv"
-        },
-        {
-          "nome": "05 — CONTROLE DE PENDÊNCIAS",
-          "arquivos": 2,
-          "link": "https://drive.google.com/drive/folders/1PxkQOTnPOKIwLGgYiQOAIlzowe3RlABh"
-        },
-        {
-          "nome": "06 — RELATÓRIOS ACADÊMICOS",
-          "arquivos": 2,
-          "link": "https://drive.google.com/drive/folders/1a3rmIhQPC33eJvaVamzErtfQ3Xgpnglo"
-        },
-        {
-          "nome": "07 — AUTOMAÇÕES",
-          "arquivos": 2,
-          "link": "https://drive.google.com/drive/folders/1dOixqaYz5_aLzQtZNUzBpBPAqqyqS0Dq"
-        }
-      ]
-    },
-    {
-      "nome": "01 — MATRÍCULA E DOCUMENTOS",
-      "arquivos": 7,
-      "subpastas": 6,
-      "link": "https://drive.google.com/drive/folders/1e2zTcpcJrlPfytuCyUgE5JmCT9G2B_Ss",
-      "pastas": [
-        {
-          "nome": "01 — DOCUMENTOS PESSOAIS",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/11OnTlbos0IqGAcBX6xt5anVeVQB9Cm9a"
-        },
-        {
-          "nome": "02 — DOCUMENTOS DE MATRÍCULA",
-          "arquivos": 2,
-          "link": "https://drive.google.com/drive/folders/1KZwMoO52f1D4B3t1cJS0EuXk1HUw6q16"
-        },
-        {
-          "nome": "03 — CONTRATO E COMPROVANTES",
-          "arquivos": 2,
-          "link": "https://drive.google.com/drive/folders/1rkRmaRhMNjMg6Ff958nju_Yxy_6LWmeg"
-        },
-        {
-          "nome": "04 — DECLARAÇÕES",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/1tYvkgQhaauG6CgNM6d6B-sLAuL-7ivuG"
-        },
-        {
-          "nome": "05 — DOCUMENTOS INSTITUCIONAIS",
-          "arquivos": 2,
-          "link": "https://drive.google.com/drive/folders/150tXmOtR9P40ftPBQdW-xJzEctqtBiGc"
-        },
-        {
-          "nome": "06 — HISTÓRICO ACADÊMICO",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/10mFGPYZC0wFIAuBJ-I3w8Uu68QOoX0j_"
-        }
-      ]
-    },
-    {
-      "nome": "02 — SEMESTRE ATUAL",
+      "nome": "Formatura 2026 — Telão",
       "arquivos": 1,
-      "subpastas": 1,
-      "link": "https://drive.google.com/drive/folders/1JvNf1ydqcLdaw00O7lqS1MOT3o0xWZ1v",
-      "pastas": [
-        {
-          "nome": "01 — Disciplinas do 1º período",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/1sDet3ij7ZAEKFK-XjLj3zAWz5UTb1g-I"
-        }
-      ]
-    },
-    {
-      "nome": "03 — PROVAS E REVISÕES",
-      "arquivos": 2,
-      "subpastas": 9,
-      "link": "https://drive.google.com/drive/folders/1GMGRAAYUr832xokDm4PBjjk13NkS9isw",
-      "pastas": [
-        {
-          "nome": "01 — Calendário de Avaliações",
-          "arquivos": 1,
-          "link": "https://drive.google.com/drive/folders/1ufUH8cuIgcZ6Gz_kr3jU74E3iTJWs-S0"
-        },
-        {
-          "nome": "02 — Provas por Disciplina",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/174UWvlagVK7UMfJYsyL7HGJwZBegnR8Z"
-        },
-        {
-          "nome": "03 — Simulados",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/1ih5EzquYLZcPzehKyUmBy-8zDDlNqNi_"
-        },
-        {
-          "nome": "04 — Banco de Questões",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/1XDgg58IX_yCOoVj7SY7O7WiwugjTZawD"
-        },
-        {
-          "nome": "05 — Revisões para Provas",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/1OjjKHDm57RgTU0tft98N86u6d1lh3Uvp"
-        },
-        {
-          "nome": "06 — Dúvidas e Conteúdos Pendentes",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/1OxZT-ZYnyjw500jlcZcNMZO0wR0KO0au"
-        },
-        {
-          "nome": "07 — Desempenho e Notas",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/1fSi7_mTOM9nqtqIE46h4Ma1bxyCTulih"
-        },
-        {
-          "nome": "08 — Planejamento de Estudos",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/19S87Cq4Xmcvyy3zfOTypR_YglyhKWkvm"
-        },
-        {
-          "nome": "09 — Conteúdos para Estudar",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/1pwZnGRhuRGbAbxjTvzR-rEybor95h7D-"
-        }
-      ]
-    },
-    {
-      "nome": "04 — TRABALHOS E SEMINÁRIOS",
-      "arquivos": 3,
-      "subpastas": 7,
-      "link": "https://drive.google.com/drive/folders/1GWDHyuwLHqNq2Y-5rSpQf9Ba3TKqAu3u",
-      "pastas": [
-        {
-          "nome": "01 — Trabalhos Individuais",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/1Li6Vy-eg1XK4sxqOt_cUQfyMtRnR-51T"
-        },
-        {
-          "nome": "02 — Trabalhos em Grupo",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/1OvVjGze4B5y0uo3d4UJq1kPTYtDyd7CQ"
-        },
-        {
-          "nome": "03 — Seminários e Apresentações",
-          "arquivos": 1,
-          "link": "https://drive.google.com/drive/folders/1wSJd6bz0kYZSqxtSV0XEuYO2fknzLDIu"
-        },
-        {
-          "nome": "04 — Relatórios Acadêmicos",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/1jUi2xRd10vFm6-hISKrAC_8QZ_4fTAbY"
-        },
-        {
-          "nome": "05 — Projetos Integradores",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/1wTryVHJ5uAQfbby6zKLTvOTuwUxtgXFK"
-        },
-        {
-          "nome": "06 — Pesquisas Científicas",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/1XAzZGzKnY8XQgsKZozmbXMFVfyTjyOru"
-        },
-        {
-          "nome": "07 — Trabalhos Entregues",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/1hRn83iYTC7gvPucWxJMnXoCre-3sYlPg"
-        }
-      ]
-    },
-    {
-      "nome": "05 — BIBLIOTECA DIGITAL",
-      "arquivos": 2,
-      "subpastas": 7,
-      "link": "https://drive.google.com/drive/folders/1tJg7T49xUKPeMKxA3X13CQo4xZ-gidWG",
-      "pastas": [
-        {
-          "nome": "01 — Livros de Odontologia",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/14Yiwt-UmyJzG6ky4vbiOzDNb4mXRmC4T"
-        },
-        {
-          "nome": "02 — Anatomia e Histologia",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/11dAZky3oQG81KT2UBC-XezJWoSwYnuQT"
-        },
-        {
-          "nome": "03 — Artigos Científicos",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/1pO6hnTxC7j6LJPIQU4NzhzeQv7WeYDah"
-        },
-        {
-          "nome": "04 — Revistas e Publicações",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/1SDo-qlu6wpF3LDjstgmL54_d-DX5oFuR"
-        },
-        {
-          "nome": "05 — Manuais e Protocolos",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/1xkXIzrKsPmwU2O7rkI7KHE4BQXwMRmau"
-        },
-        {
-          "nome": "06 — Atlas e Materiais Visuais",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/1ncFpCsFseKuvKhBqmcstqPAjCtIz2fyP"
-        },
-        {
-          "nome": "07 — Referências Bibliográficas",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/14J7YnGeg-IKHt2twyQLOd_85H8rRTiTi"
-        }
-      ]
-    },
-    {
-      "nome": "06 — LABORATÓRIOS E CLÍNICA",
-      "arquivos": 1,
-      "subpastas": 7,
-      "link": "https://drive.google.com/drive/folders/1S2wGNJ_U_5ycEn5Qyo804h7G-dSpJ3t9",
-      "pastas": [
-        {
-          "nome": "01 — Orientações dos Laboratórios",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/1a5IOO5BS6evzFQJHlicgcRNWM7lh-nGh"
-        },
-        {
-          "nome": "02 — Aulas Práticas",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/1gdtuAB3itN33swZRmLcwK5sU1PizNc1-"
-        },
-        {
-          "nome": "03 — Materiais e Instrumentais",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/1MM4zHRKZ5_L4PRVSw1PXiQbogAzumUPN"
-        },
-        {
-          "nome": "04 — Biossegurança",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/1q1rU79xGWMJTOIxeRSe_q5xJTf8YA3gn"
-        },
-        {
-          "nome": "05 — Protocolos e Procedimentos",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/1nN3gSnXWIPq0svnR8pKibPX0ChgCnoYt"
-        },
-        {
-          "nome": "06 — Avaliações Práticas",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/1x2QPFVKl93LL1xsfmDQ6jSOUCkb4Q_eJ"
-        },
-        {
-          "nome": "07 — Relatórios de Práticas",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/1U57qaJiIUgpPDn4wF_OLMDFc-l3KsaSr"
-        }
-      ]
-    },
-    {
-      "nome": "07 — CERTIFICADOS E EVENTOS",
-      "arquivos": 2,
-      "subpastas": 7,
-      "link": "https://drive.google.com/drive/folders/1jTGSUyxx3wJA9b0MxhX_EaF56QkuFfdM",
-      "pastas": [
-        {
-          "nome": "01 — Congressos e Simpósios",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/1YOmMGGS11Vn_KsEQs1HZO_xjcLkNpFgc"
-        },
-        {
-          "nome": "02 — Palestras e Workshops",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/1M6U2hpVXkGKQOTew2cUo9R58wJSrwxBE"
-        },
-        {
-          "nome": "03 — Cursos e Capacitações",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/1Osa9f02rnqyB9iPnU1cwuX6AInbQKqRk"
-        },
-        {
-          "nome": "04 — Certificados",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/1uodwQuyTP9Kip_t528vJU4fIdBtfaHlr"
-        },
-        {
-          "nome": "05 — Atividades Complementares",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/1eSulHKxN9D7NAKq8Ot76NdqlJBvFSgD6"
-        },
-        {
-          "nome": "06 — Comprovantes e Declarações",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/1V20mEtUjWTmogwmUKj22dcyY5xWZuSGN"
-        },
-        {
-          "nome": "07 — Controle de Horas Complementares",
-          "arquivos": 1,
-          "link": "https://drive.google.com/drive/folders/1sY8UWVWJnawHIBlGSDYDwh0ONXFaZrLI"
-        }
-      ]
-    },
-    {
-      "nome": "08 — ESTÁGIOS E CARREIRA",
-      "arquivos": 3,
-      "subpastas": 4,
-      "link": "https://drive.google.com/drive/folders/1sSlzbMCxMFLOucAOX97gnmx8USO0qgO6",
-      "pastas": [
-        {
-          "nome": "01 — ORIENTAÇÕES",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/1VzbJozscf1b7phUn3WAriNVvL4X8LBml"
-        },
-        {
-          "nome": "02 — ATIVIDADES PRÁTICAS",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/1zbguUEMW_jGWXP3qHt1H37ORVoQZaPKV"
-        },
-        {
-          "nome": "03 — RELATÓRIOS",
-          "arquivos": 2,
-          "link": "https://drive.google.com/drive/folders/1Y6RCBn1YYg2J0gLCocpLPwtBWwe3js9J"
-        },
-        {
-          "nome": "04 — COMPROVANTES",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/1BOFCXpQg3KAkIvrCfjG8m-wuiRUXODeZ"
-        }
-      ]
-    },
-    {
-      "nome": "09 — SEMESTRES CONCLUÍDOS",
-      "arquivos": 3,
-      "subpastas": 4,
-      "link": "https://drive.google.com/drive/folders/1HyV_Q4vawGiIcjLa7gejDlSaa_iDjKLa",
-      "pastas": [
-        {
-          "nome": "01 — SEMESTRES CONCLUÍDOS",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/1AEG2itbUaTtQ0s3IuszaBVZPJSxPtwB2"
-        },
-        {
-          "nome": "02 — TRABALHOS ANTIGOS",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/1QscPd8IFquSS4yDFnrlymNa022dl_E-0"
-        },
-        {
-          "nome": "03 — DOCUMENTOS ARQUIVADOS",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/1yGt3btFUpeLchdBZO-dyo_Mmv-6PxYXX"
-        },
-        {
-          "nome": "04 — ESTRUTURAS ANTIGAS",
-          "arquivos": 1,
-          "link": "https://drive.google.com/drive/folders/1QAldpeit4QUYuTo0CYSjeRrRNVoi5Van"
-        }
-      ]
-    },
-    {
-      "nome": "10 — FINANCEIRO ACADÊMICO",
-      "arquivos": 3,
-      "subpastas": 4,
-      "link": "https://drive.google.com/drive/folders/1-QGSZLcvrXLHanM72_61jsUNYmNKmtRw",
-      "pastas": [
-        {
-          "nome": "01 — MENSALIDADES",
-          "arquivos": 1,
-          "link": "https://drive.google.com/drive/folders/1vx3936Wc-b7yuwsDqqff73cnSrcw3IQ8"
-        },
-        {
-          "nome": "02 — COMPROVANTES DE PAGAMENTO",
-          "arquivos": 1,
-          "link": "https://drive.google.com/drive/folders/1CDo2yaUkh74DWLvu_Mw7UWsep89A_qVX"
-        },
-        {
-          "nome": "03 — BOLSAS E DESCONTOS",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/1NRofGPJIMNaweEOSIonP1X41eJtC21vL"
-        },
-        {
-          "nome": "04 — PLANEJAMENTO FINANCEIRO",
-          "arquivos": 0,
-          "link": "https://drive.google.com/drive/folders/14y1lvZqiqt_jCn-GOEJAMP09VsRNDHFf"
-        }
-      ]
+      "subpastas": 0,
+      "link": "https://drive.google.com/drive/folders/1yuVvMj4eVMOrhhTRGpbNLmWmilqcuBmV",
+      "pastas": []
     },
     {
       "nome": "11 — RECEBIDOS DA INSTITUIÇÃO (documentos antigos)",
@@ -474,15 +73,416 @@
       ]
     },
     {
-      "nome": "Formatura 2026 — Telão",
+      "nome": "10 — FINANCEIRO ACADÊMICO",
+      "arquivos": 3,
+      "subpastas": 4,
+      "link": "https://drive.google.com/drive/folders/1-QGSZLcvrXLHanM72_61jsUNYmNKmtRw",
+      "pastas": [
+        {
+          "nome": "04 — PLANEJAMENTO FINANCEIRO",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/14y1lvZqiqt_jCn-GOEJAMP09VsRNDHFf"
+        },
+        {
+          "nome": "03 — BOLSAS E DESCONTOS",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/1NRofGPJIMNaweEOSIonP1X41eJtC21vL"
+        },
+        {
+          "nome": "02 — COMPROVANTES DE PAGAMENTO",
+          "arquivos": 1,
+          "link": "https://drive.google.com/drive/folders/1CDo2yaUkh74DWLvu_Mw7UWsep89A_qVX"
+        },
+        {
+          "nome": "01 — MENSALIDADES",
+          "arquivos": 1,
+          "link": "https://drive.google.com/drive/folders/1vx3936Wc-b7yuwsDqqff73cnSrcw3IQ8"
+        }
+      ]
+    },
+    {
+      "nome": "09 — SEMESTRES CONCLUÍDOS",
+      "arquivos": 3,
+      "subpastas": 4,
+      "link": "https://drive.google.com/drive/folders/1HyV_Q4vawGiIcjLa7gejDlSaa_iDjKLa",
+      "pastas": [
+        {
+          "nome": "04 — ESTRUTURAS ANTIGAS",
+          "arquivos": 1,
+          "link": "https://drive.google.com/drive/folders/1QAldpeit4QUYuTo0CYSjeRrRNVoi5Van"
+        },
+        {
+          "nome": "03 — DOCUMENTOS ARQUIVADOS",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/1yGt3btFUpeLchdBZO-dyo_Mmv-6PxYXX"
+        },
+        {
+          "nome": "02 — TRABALHOS ANTIGOS",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/1QscPd8IFquSS4yDFnrlymNa022dl_E-0"
+        },
+        {
+          "nome": "01 — SEMESTRES CONCLUÍDOS",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/1AEG2itbUaTtQ0s3IuszaBVZPJSxPtwB2"
+        }
+      ]
+    },
+    {
+      "nome": "08 — ESTÁGIOS E CARREIRA",
+      "arquivos": 3,
+      "subpastas": 4,
+      "link": "https://drive.google.com/drive/folders/1sSlzbMCxMFLOucAOX97gnmx8USO0qgO6",
+      "pastas": [
+        {
+          "nome": "04 — COMPROVANTES",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/1BOFCXpQg3KAkIvrCfjG8m-wuiRUXODeZ"
+        },
+        {
+          "nome": "03 — RELATÓRIOS",
+          "arquivos": 2,
+          "link": "https://drive.google.com/drive/folders/1Y6RCBn1YYg2J0gLCocpLPwtBWwe3js9J"
+        },
+        {
+          "nome": "02 — ATIVIDADES PRÁTICAS",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/1zbguUEMW_jGWXP3qHt1H37ORVoQZaPKV"
+        },
+        {
+          "nome": "01 — ORIENTAÇÕES",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/1VzbJozscf1b7phUn3WAriNVvL4X8LBml"
+        }
+      ]
+    },
+    {
+      "nome": "07 — CERTIFICADOS E EVENTOS",
+      "arquivos": 2,
+      "subpastas": 7,
+      "link": "https://drive.google.com/drive/folders/1jTGSUyxx3wJA9b0MxhX_EaF56QkuFfdM",
+      "pastas": [
+        {
+          "nome": "07 — Controle de Horas Complementares",
+          "arquivos": 1,
+          "link": "https://drive.google.com/drive/folders/1sY8UWVWJnawHIBlGSDYDwh0ONXFaZrLI"
+        },
+        {
+          "nome": "06 — Comprovantes e Declarações",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/1V20mEtUjWTmogwmUKj22dcyY5xWZuSGN"
+        },
+        {
+          "nome": "05 — Atividades Complementares",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/1eSulHKxN9D7NAKq8Ot76NdqlJBvFSgD6"
+        },
+        {
+          "nome": "04 — Certificados",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/1uodwQuyTP9Kip_t528vJU4fIdBtfaHlr"
+        },
+        {
+          "nome": "03 — Cursos e Capacitações",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/1Osa9f02rnqyB9iPnU1cwuX6AInbQKqRk"
+        },
+        {
+          "nome": "02 — Palestras e Workshops",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/1M6U2hpVXkGKQOTew2cUo9R58wJSrwxBE"
+        },
+        {
+          "nome": "01 — Congressos e Simpósios",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/1YOmMGGS11Vn_KsEQs1HZO_xjcLkNpFgc"
+        }
+      ]
+    },
+    {
+      "nome": "06 — LABORATÓRIOS E CLÍNICA",
       "arquivos": 1,
-      "subpastas": 0,
-      "link": "https://drive.google.com/drive/folders/1yuVvMj4eVMOrhhTRGpbNLmWmilqcuBmV",
-      "pastas": []
+      "subpastas": 7,
+      "link": "https://drive.google.com/drive/folders/1S2wGNJ_U_5ycEn5Qyo804h7G-dSpJ3t9",
+      "pastas": [
+        {
+          "nome": "07 — Relatórios de Práticas",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/1U57qaJiIUgpPDn4wF_OLMDFc-l3KsaSr"
+        },
+        {
+          "nome": "06 — Avaliações Práticas",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/1x2QPFVKl93LL1xsfmDQ6jSOUCkb4Q_eJ"
+        },
+        {
+          "nome": "05 — Protocolos e Procedimentos",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/1nN3gSnXWIPq0svnR8pKibPX0ChgCnoYt"
+        },
+        {
+          "nome": "04 — Biossegurança",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/1q1rU79xGWMJTOIxeRSe_q5xJTf8YA3gn"
+        },
+        {
+          "nome": "03 — Materiais e Instrumentais",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/1MM4zHRKZ5_L4PRVSw1PXiQbogAzumUPN"
+        },
+        {
+          "nome": "02 — Aulas Práticas",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/1gdtuAB3itN33swZRmLcwK5sU1PizNc1-"
+        },
+        {
+          "nome": "01 — Orientações dos Laboratórios",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/1a5IOO5BS6evzFQJHlicgcRNWM7lh-nGh"
+        }
+      ]
+    },
+    {
+      "nome": "05 — BIBLIOTECA DIGITAL",
+      "arquivos": 2,
+      "subpastas": 7,
+      "link": "https://drive.google.com/drive/folders/1tJg7T49xUKPeMKxA3X13CQo4xZ-gidWG",
+      "pastas": [
+        {
+          "nome": "07 — Referências Bibliográficas",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/14J7YnGeg-IKHt2twyQLOd_85H8rRTiTi"
+        },
+        {
+          "nome": "06 — Atlas e Materiais Visuais",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/1ncFpCsFseKuvKhBqmcstqPAjCtIz2fyP"
+        },
+        {
+          "nome": "05 — Manuais e Protocolos",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/1xkXIzrKsPmwU2O7rkI7KHE4BQXwMRmau"
+        },
+        {
+          "nome": "04 — Revistas e Publicações",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/1SDo-qlu6wpF3LDjstgmL54_d-DX5oFuR"
+        },
+        {
+          "nome": "03 — Artigos Científicos",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/1pO6hnTxC7j6LJPIQU4NzhzeQv7WeYDah"
+        },
+        {
+          "nome": "02 — Anatomia e Histologia",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/11dAZky3oQG81KT2UBC-XezJWoSwYnuQT"
+        },
+        {
+          "nome": "01 — Livros de Odontologia",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/14Yiwt-UmyJzG6ky4vbiOzDNb4mXRmC4T"
+        }
+      ]
+    },
+    {
+      "nome": "04 — TRABALHOS E SEMINÁRIOS",
+      "arquivos": 3,
+      "subpastas": 7,
+      "link": "https://drive.google.com/drive/folders/1GWDHyuwLHqNq2Y-5rSpQf9Ba3TKqAu3u",
+      "pastas": [
+        {
+          "nome": "07 — Trabalhos Entregues",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/1hRn83iYTC7gvPucWxJMnXoCre-3sYlPg"
+        },
+        {
+          "nome": "06 — Pesquisas Científicas",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/1XAzZGzKnY8XQgsKZozmbXMFVfyTjyOru"
+        },
+        {
+          "nome": "05 — Projetos Integradores",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/1wTryVHJ5uAQfbby6zKLTvOTuwUxtgXFK"
+        },
+        {
+          "nome": "04 — Relatórios Acadêmicos",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/1jUi2xRd10vFm6-hISKrAC_8QZ_4fTAbY"
+        },
+        {
+          "nome": "03 — Seminários e Apresentações",
+          "arquivos": 1,
+          "link": "https://drive.google.com/drive/folders/1wSJd6bz0kYZSqxtSV0XEuYO2fknzLDIu"
+        },
+        {
+          "nome": "02 — Trabalhos em Grupo",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/1OvVjGze4B5y0uo3d4UJq1kPTYtDyd7CQ"
+        },
+        {
+          "nome": "01 — Trabalhos Individuais",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/1Li6Vy-eg1XK4sxqOt_cUQfyMtRnR-51T"
+        }
+      ]
+    },
+    {
+      "nome": "03 — PROVAS E REVISÕES",
+      "arquivos": 2,
+      "subpastas": 9,
+      "link": "https://drive.google.com/drive/folders/1GMGRAAYUr832xokDm4PBjjk13NkS9isw",
+      "pastas": [
+        {
+          "nome": "09 — Conteúdos para Estudar",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/1pwZnGRhuRGbAbxjTvzR-rEybor95h7D-"
+        },
+        {
+          "nome": "08 — Planejamento de Estudos",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/19S87Cq4Xmcvyy3zfOTypR_YglyhKWkvm"
+        },
+        {
+          "nome": "07 — Desempenho e Notas",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/1fSi7_mTOM9nqtqIE46h4Ma1bxyCTulih"
+        },
+        {
+          "nome": "06 — Dúvidas e Conteúdos Pendentes",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/1OxZT-ZYnyjw500jlcZcNMZO0wR0KO0au"
+        },
+        {
+          "nome": "05 — Revisões para Provas",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/1OjjKHDm57RgTU0tft98N86u6d1lh3Uvp"
+        },
+        {
+          "nome": "04 — Banco de Questões",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/1XDgg58IX_yCOoVj7SY7O7WiwugjTZawD"
+        },
+        {
+          "nome": "03 — Simulados",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/1ih5EzquYLZcPzehKyUmBy-8zDDlNqNi_"
+        },
+        {
+          "nome": "02 — Provas por Disciplina",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/174UWvlagVK7UMfJYsyL7HGJwZBegnR8Z"
+        },
+        {
+          "nome": "01 — Calendário de Avaliações",
+          "arquivos": 1,
+          "link": "https://drive.google.com/drive/folders/1ufUH8cuIgcZ6Gz_kr3jU74E3iTJWs-S0"
+        }
+      ]
+    },
+    {
+      "nome": "02 — SEMESTRE ATUAL",
+      "arquivos": 1,
+      "subpastas": 1,
+      "link": "https://drive.google.com/drive/folders/1JvNf1ydqcLdaw00O7lqS1MOT3o0xWZ1v",
+      "pastas": [
+        {
+          "nome": "01 — Disciplinas do 1º período",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/1sDet3ij7ZAEKFK-XjLj3zAWz5UTb1g-I"
+        }
+      ]
+    },
+    {
+      "nome": "01 — MATRÍCULA E DOCUMENTOS",
+      "arquivos": 5,
+      "subpastas": 6,
+      "link": "https://drive.google.com/drive/folders/1e2zTcpcJrlPfytuCyUgE5JmCT9G2B_Ss",
+      "pastas": [
+        {
+          "nome": "06 — HISTÓRICO ACADÊMICO",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/10mFGPYZC0wFIAuBJ-I3w8Uu68QOoX0j_"
+        },
+        {
+          "nome": "05 — DOCUMENTOS INSTITUCIONAIS",
+          "arquivos": 2,
+          "link": "https://drive.google.com/drive/folders/150tXmOtR9P40ftPBQdW-xJzEctqtBiGc"
+        },
+        {
+          "nome": "04 — DECLARAÇÕES",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/1tYvkgQhaauG6CgNM6d6B-sLAuL-7ivuG"
+        },
+        {
+          "nome": "03 — CONTRATO E COMPROVANTES",
+          "arquivos": 2,
+          "link": "https://drive.google.com/drive/folders/1rkRmaRhMNjMg6Ff958nju_Yxy_6LWmeg"
+        },
+        {
+          "nome": "02 — DOCUMENTOS DE MATRÍCULA",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/1KZwMoO52f1D4B3t1cJS0EuXk1HUw6q16"
+        },
+        {
+          "nome": "01 — DOCUMENTOS PESSOAIS",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/11OnTlbos0IqGAcBX6xt5anVeVQB9Cm9a"
+        }
+      ]
+    },
+    {
+      "nome": "00 — CENTRAL ACADÊMICA",
+      "arquivos": 11,
+      "subpastas": 8,
+      "link": "https://drive.google.com/drive/folders/1XlVO3ZAezJC59w5T07H2mXWr4Cf42CQH",
+      "pastas": [
+        {
+          "nome": "02 — CONTATOS E CANAIS OFICIAIS",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/17eTlinYJ3VkvUh_6oPJkMzUeZd1cONzC"
+        },
+        {
+          "nome": "07 — AUTOMAÇÕES",
+          "arquivos": 2,
+          "link": "https://drive.google.com/drive/folders/1dOixqaYz5_aLzQtZNUzBpBPAqqyqS0Dq"
+        },
+        {
+          "nome": "06 — RELATÓRIOS ACADÊMICOS",
+          "arquivos": 2,
+          "link": "https://drive.google.com/drive/folders/1a3rmIhQPC33eJvaVamzErtfQ3Xgpnglo"
+        },
+        {
+          "nome": "05 — CONTROLE DE PENDÊNCIAS",
+          "arquivos": 2,
+          "link": "https://drive.google.com/drive/folders/1PxkQOTnPOKIwLGgYiQOAIlzowe3RlABh"
+        },
+        {
+          "nome": "04 — CENTRAL DE ATIVIDADES",
+          "arquivos": 1,
+          "link": "https://drive.google.com/drive/folders/1ZcEnLMcJCHDypkbf-aO7fwwhI9dj1uKv"
+        },
+        {
+          "nome": "03 — HORÁRIOS",
+          "arquivos": 1,
+          "link": "https://drive.google.com/drive/folders/1wojtGdIULzohF9MLjpiNQbJcmO5c3SuW"
+        },
+        {
+          "nome": "02 — CALENDÁRIO ACADÊMICO",
+          "arquivos": 0,
+          "link": "https://drive.google.com/drive/folders/1WpilgMkg2a5eYg_wpNY69UIG2PCyXLRP"
+        },
+        {
+          "nome": "01 — PAINEL ACADÊMICO",
+          "arquivos": 2,
+          "link": "https://drive.google.com/drive/folders/1TquWpkkIFBEoXRsk0jMgbl2HZXHRxA3J"
+        }
+      ]
     }
   ],
-  "totalArquivos": 42,
-  "totalPastas": 185,
+  "totalArquivos": 40,
+  "totalPastas": 79,
   "financeiro": [
     {
       "descricao": "1ª parcela 2027 - Odontologia 1º período",
@@ -494,1591 +494,19 @@
   "agenda": [],
   "pastasDrive": [
     {
-      "nome": "00 — CENTRAL ACADÊMICA",
-      "id": "1XlVO3ZAezJC59w5T07H2mXWr4Cf42CQH",
-      "link": "https://drive.google.com/drive/folders/1XlVO3ZAezJC59w5T07H2mXWr4Cf42CQH",
+      "nome": "Formatura 2026 — Telão",
+      "id": "1yuVvMj4eVMOrhhTRGpbNLmWmilqcuBmV",
+      "link": "https://drive.google.com/drive/folders/1yuVvMj4eVMOrhhTRGpbNLmWmilqcuBmV",
       "arquivos": [
         {
-          "nome": "00 · Painel geral — Central Acadêmica",
-          "id": "1jptrtmNh2OrPDYu0GYOSl-89tm5bpw--bnoNnaOE9Uk",
-          "link": "https://docs.google.com/spreadsheets/d/1jptrtmNh2OrPDYu0GYOSl-89tm5bpw--bnoNnaOE9Uk/edit?usp=drivesdk",
-          "mod": "2026-11-19",
-          "tipo": "application/vnd.google-apps.spreadsheet"
+          "nome": "Telão — Formatura Darcy 2026 (18 telas).pdf",
+          "id": "1WtB2Xt1NJEp9OzvNcUaTMSAxXaKq7d-r",
+          "link": "https://drive.google.com/file/d/1WtB2Xt1NJEp9OzvNcUaTMSAxXaKq7d-r/view?usp=drivesdk",
+          "mod": "2026-11-20",
+          "tipo": "application/pdf"
         }
       ],
-      "subpastas": [
-        {
-          "nome": "01 — PAINEL ACADÊMICO",
-          "id": "1TquWpkkIFBEoXRsk0jMgbl2HZXHRxA3J",
-          "link": "https://drive.google.com/drive/folders/1TquWpkkIFBEoXRsk0jMgbl2HZXHRxA3J",
-          "arquivos": [
-            {
-              "nome": "PAINEL ACADÊMICO — SEMESTRE ATUAL",
-              "id": "1UUeVVpQzscaY_wFxjEwtTnkMrQk-PKtzTC8NtZBPsik",
-              "link": "https://docs.google.com/document/d/1UUeVVpQzscaY_wFxjEwtTnkMrQk-PKtzTC8NtZBPsik/edit?usp=drivesdk",
-              "mod": "2026-11-13",
-              "tipo": "application/vnd.google-apps.document"
-            },
-            {
-              "nome": "PAINEL DE HORAS E TRAJETÓRIA — ODONTOLOGIA 2027",
-              "id": "1tg1HPlK0dgLEOGH6Lz-B5wu8T_Dsxkv4SXB8sso92U0",
-              "link": "https://docs.google.com/spreadsheets/d/1tg1HPlK0dgLEOGH6Lz-B5wu8T_Dsxkv4SXB8sso92U0/edit?usp=drivesdk",
-              "mod": "2026-11-19",
-              "tipo": "application/vnd.google-apps.spreadsheet"
-            }
-          ],
-          "subpastas": []
-        },
-        {
-          "nome": "02 — CALENDÁRIO ACADÊMICO",
-          "id": "1WpilgMkg2a5eYg_wpNY69UIG2PCyXLRP",
-          "link": "https://drive.google.com/drive/folders/1WpilgMkg2a5eYg_wpNY69UIG2PCyXLRP",
-          "arquivos": [],
-          "subpastas": []
-        },
-        {
-          "nome": "02 — CONTATOS E CANAIS OFICIAIS",
-          "id": "17eTlinYJ3VkvUh_6oPJkMzUeZd1cONzC",
-          "link": "https://drive.google.com/drive/folders/17eTlinYJ3VkvUh_6oPJkMzUeZd1cONzC",
-          "arquivos": [],
-          "subpastas": []
-        },
-        {
-          "nome": "03 — HORÁRIOS",
-          "id": "1wojtGdIULzohF9MLjpiNQbJcmO5c3SuW",
-          "link": "https://drive.google.com/drive/folders/1wojtGdIULzohF9MLjpiNQbJcmO5c3SuW",
-          "arquivos": [
-            {
-              "nome": "PAINEL DE DISCIPLINAS E HORÁRIOS — 1º TERMO 2027/1",
-              "id": "1QwWOvuBNSV-zur6429p6ZkBv-WcbZwRUT1U4PUcBfB0",
-              "link": "https://docs.google.com/spreadsheets/d/1QwWOvuBNSV-zur6429p6ZkBv-WcbZwRUT1U4PUcBfB0/edit?usp=drivesdk",
-              "mod": "2026-11-13",
-              "tipo": "application/vnd.google-apps.spreadsheet"
-            }
-          ],
-          "subpastas": []
-        },
-        {
-          "nome": "04 — CENTRAL DE ATIVIDADES",
-          "id": "1ZcEnLMcJCHDypkbf-aO7fwwhI9dj1uKv",
-          "link": "https://drive.google.com/drive/folders/1ZcEnLMcJCHDypkbf-aO7fwwhI9dj1uKv",
-          "arquivos": [
-            {
-              "nome": "CONTROLE GERAL DE ATIVIDADES — ODONTOLOGIA",
-              "id": "18PZsemrHiPzLxxwn2bGL-6qM4iJG95vEUZBQkIEjWRo",
-              "link": "https://docs.google.com/spreadsheets/d/18PZsemrHiPzLxxwn2bGL-6qM4iJG95vEUZBQkIEjWRo/edit?usp=drivesdk",
-              "mod": "2026-11-13",
-              "tipo": "application/vnd.google-apps.spreadsheet"
-            }
-          ],
-          "subpastas": []
-        },
-        {
-          "nome": "05 — CONTROLE DE PENDÊNCIAS",
-          "id": "1PxkQOTnPOKIwLGgYiQOAIlzowe3RlABh",
-          "link": "https://drive.google.com/drive/folders/1PxkQOTnPOKIwLGgYiQOAIlzowe3RlABh",
-          "arquivos": [
-            {
-              "nome": "CONTROLE DE DOCUMENTAÇÃO ACADÊMICA",
-              "id": "1uV5w7MY3eoHI4uBhr9zkAWcnQvW3pdQ4EepNPxWo2ZM",
-              "link": "https://docs.google.com/spreadsheets/d/1uV5w7MY3eoHI4uBhr9zkAWcnQvW3pdQ4EepNPxWo2ZM/edit?usp=drivesdk",
-              "mod": "2026-11-13",
-              "tipo": "application/vnd.google-apps.spreadsheet"
-            },
-            {
-              "nome": "PENDÊNCIAS E PRÓXIMOS PASSOS — 2027/1",
-              "id": "1CnMNEuFsJGveXsnMZ2xJv37H3ma5z1MfMdb-hfx4nlg",
-              "link": "https://docs.google.com/document/d/1CnMNEuFsJGveXsnMZ2xJv37H3ma5z1MfMdb-hfx4nlg/edit?usp=drivesdk",
-              "mod": "2026-11-13",
-              "tipo": "application/vnd.google-apps.document"
-            }
-          ],
-          "subpastas": []
-        },
-        {
-          "nome": "06 — RELATÓRIOS ACADÊMICOS",
-          "id": "1a3rmIhQPC33eJvaVamzErtfQ3Xgpnglo",
-          "link": "https://drive.google.com/drive/folders/1a3rmIhQPC33eJvaVamzErtfQ3Xgpnglo",
-          "arquivos": [
-            {
-              "nome": "REGISTRO DE OPERAÇÕES — CENTRAL ACADÊMICA",
-              "id": "1GEXr8I-5neKL57KFbHXuFjd20RzIc3qTuwShbZ7NBJM",
-              "link": "https://docs.google.com/spreadsheets/d/1GEXr8I-5neKL57KFbHXuFjd20RzIc3qTuwShbZ7NBJM/edit?usp=drivesdk",
-              "mod": "2026-11-13",
-              "tipo": "application/vnd.google-apps.spreadsheet"
-            },
-            {
-              "nome": "RELATÓRIO DE IMPLANTAÇÃO — CENTRAL ACADÊMICA",
-              "id": "1M6sRZ5ew-OQ15wuQPMHvRYY-h5jXOVw27IWmzKVhKiE",
-              "link": "https://docs.google.com/document/d/1M6sRZ5ew-OQ15wuQPMHvRYY-h5jXOVw27IWmzKVhKiE/edit?usp=drivesdk",
-              "mod": "2026-11-13",
-              "tipo": "application/vnd.google-apps.document"
-            }
-          ],
-          "subpastas": []
-        },
-        {
-          "nome": "07 — AUTOMAÇÕES",
-          "id": "1dOixqaYz5_aLzQtZNUzBpBPAqqyqS0Dq",
-          "link": "https://drive.google.com/drive/folders/1dOixqaYz5_aLzQtZNUzBpBPAqqyqS0Dq",
-          "arquivos": [
-            {
-              "nome": "AUTOMAÇÕES — CENTRAL ACADÊMICA (código Apps Script)",
-              "id": "1bNVQjygl9kPFr4U8Zz205Rn0_xbRYJqQBDGJSoWPn0A",
-              "link": "https://docs.google.com/document/d/1bNVQjygl9kPFr4U8Zz205Rn0_xbRYJqQBDGJSoWPn0A/edit?usp=drivesdk",
-              "mod": "2026-11-13",
-              "tipo": "application/vnd.google-apps.document"
-            },
-            {
-              "nome": "CentralAcademica2027.gs",
-              "id": "16Zkq_g-zDnpZ5Bq73JUmAmLeFAzYOogK",
-              "link": "https://drive.google.com/file/d/16Zkq_g-zDnpZ5Bq73JUmAmLeFAzYOogK/view?usp=drivesdk",
-              "mod": "2026-11-13",
-              "tipo": "text/plain"
-            }
-          ],
-          "subpastas": []
-        }
-      ]
-    },
-    {
-      "nome": "01 — MATRÍCULA E DOCUMENTOS",
-      "id": "1e2zTcpcJrlPfytuCyUgE5JmCT9G2B_Ss",
-      "link": "https://drive.google.com/drive/folders/1e2zTcpcJrlPfytuCyUgE5JmCT9G2B_Ss",
-      "arquivos": [
-        {
-          "nome": "01 · Matrícula — documentos e pendências",
-          "id": "1cJuHeQOZoCvCouPHA8eNes4wtvnbPjCz5aWQDOs-clo",
-          "link": "https://docs.google.com/spreadsheets/d/1cJuHeQOZoCvCouPHA8eNes4wtvnbPjCz5aWQDOs-clo/edit?usp=drivesdk",
-          "mod": "2026-11-19",
-          "tipo": "application/vnd.google-apps.spreadsheet"
-        }
-      ],
-      "subpastas": [
-        {
-          "nome": "01 — DOCUMENTOS PESSOAIS",
-          "id": "11OnTlbos0IqGAcBX6xt5anVeVQB9Cm9a",
-          "link": "https://drive.google.com/drive/folders/11OnTlbos0IqGAcBX6xt5anVeVQB9Cm9a",
-          "arquivos": [],
-          "subpastas": []
-        },
-        {
-          "nome": "02 — DOCUMENTOS DE MATRÍCULA",
-          "id": "1KZwMoO52f1D4B3t1cJS0EuXk1HUw6q16",
-          "link": "https://drive.google.com/drive/folders/1KZwMoO52f1D4B3t1cJS0EuXk1HUw6q16",
-          "arquivos": [],
-          "subpastas": [
-            {
-              "nome": "01 — Processo seletivo UNIFEB 2027",
-              "id": "13OP9YcHPdsu21LeUPHgLnlFrH32xy4jL",
-              "link": "https://drive.google.com/drive/folders/13OP9YcHPdsu21LeUPHgLnlFrH32xy4jL",
-              "arquivos": [],
-              "subpastas": []
-            },
-            {
-              "nome": "02 — Processo seletivo UNIFAFIBE 2027",
-              "id": "1HMgxsvEpkSMaCEORkJAHfeQZBkSAZ04X",
-              "link": "https://drive.google.com/drive/folders/1HMgxsvEpkSMaCEORkJAHfeQZBkSAZ04X",
-              "arquivos": [
-                {
-                  "nome": "Atalho — pasta Pagamentos (boleto SICOOB de 02/10/2026)",
-                  "id": "15K027-j_vIUVFX70rC4c3EWt4mbyGWZi",
-                  "link": "https://drive.google.com/file/d/15K027-j_vIUVFX70rC4c3EWt4mbyGWZi/view?usp=drivesdk",
-                  "mod": "2026-11-13",
-                  "tipo": "application/vnd.google-apps.shortcut"
-                },
-                {
-                  "nome": "UNIFAFIBE — Boleto SICOOB 41247370 — 02-10-2026 — R$ 970,60.pdf",
-                  "id": "1CVoIF_OzWycsrI5TTKAavBbR46Ubr6WE",
-                  "link": "https://drive.google.com/file/d/1CVoIF_OzWycsrI5TTKAavBbR46Ubr6WE/view?usp=drivesdk",
-                  "mod": "2026-11-19",
-                  "tipo": "application/pdf"
-                }
-              ],
-              "subpastas": []
-            }
-          ]
-        },
-        {
-          "nome": "03 — CONTRATO E COMPROVANTES",
-          "id": "1rkRmaRhMNjMg6Ff958nju_Yxy_6LWmeg",
-          "link": "https://drive.google.com/drive/folders/1rkRmaRhMNjMg6Ff958nju_Yxy_6LWmeg",
-          "arquivos": [
-            {
-              "nome": "Contrato UNIFEB 228519 — Odontologia 2027-1 — assinado 26-10-2026.pdf",
-              "id": "1BWD28WhpguNI-yoOKsYQR-kJW2TrNNcj",
-              "link": "https://drive.google.com/file/d/1BWD28WhpguNI-yoOKsYQR-kJW2TrNNcj/view?usp=drivesdk",
-              "mod": "2026-11-19",
-              "tipo": "application/pdf"
-            },
-            {
-              "nome": "Resumo do contrato — aumento da mensalidade (cláusula 5.8).pdf",
-              "id": "143sJ386tIi6uLJs_IjvitArobdVdITs5",
-              "link": "https://drive.google.com/file/d/143sJ386tIi6uLJs_IjvitArobdVdITs5/view?usp=drivesdk",
-              "mod": "2026-12-01",
-              "tipo": "application/pdf"
-            }
-          ],
-          "subpastas": []
-        },
-        {
-          "nome": "04 — DECLARAÇÕES",
-          "id": "1tYvkgQhaauG6CgNM6d6B-sLAuL-7ivuG",
-          "link": "https://drive.google.com/drive/folders/1tYvkgQhaauG6CgNM6d6B-sLAuL-7ivuG",
-          "arquivos": [],
-          "subpastas": []
-        },
-        {
-          "nome": "05 — DOCUMENTOS INSTITUCIONAIS",
-          "id": "150tXmOtR9P40ftPBQdW-xJzEctqtBiGc",
-          "link": "https://drive.google.com/drive/folders/150tXmOtR9P40ftPBQdW-xJzEctqtBiGc",
-          "arquivos": [
-            {
-              "nome": "Atalho — pasta FACULDADE (materiais e matriz curricular)",
-              "id": "1Airrtn7Ku_H671Xe37ZoUrN-6S1DdvfK",
-              "link": "https://drive.google.com/file/d/1Airrtn7Ku_H671Xe37ZoUrN-6S1DdvfK/view?usp=drivesdk",
-              "mod": "2026-11-13",
-              "tipo": "application/vnd.google-apps.shortcut"
-            },
-            {
-              "nome": "Atalho — Estrutura curricular do curso (PDF de 24/10)",
-              "id": "1DZq5fnNv-jT8BcX9wMfXwtG3qByaFFGC",
-              "link": "https://drive.google.com/file/d/1DZq5fnNv-jT8BcX9wMfXwtG3qByaFFGC/view?usp=drivesdk",
-              "mod": "2026-11-13",
-              "tipo": "application/vnd.google-apps.shortcut"
-            }
-          ],
-          "subpastas": []
-        },
-        {
-          "nome": "06 — HISTÓRICO ACADÊMICO",
-          "id": "10mFGPYZC0wFIAuBJ-I3w8Uu68QOoX0j_",
-          "link": "https://drive.google.com/drive/folders/10mFGPYZC0wFIAuBJ-I3w8Uu68QOoX0j_",
-          "arquivos": [],
-          "subpastas": []
-        }
-      ]
-    },
-    {
-      "nome": "02 — SEMESTRE ATUAL",
-      "id": "1JvNf1ydqcLdaw00O7lqS1MOT3o0xWZ1v",
-      "link": "https://drive.google.com/drive/folders/1JvNf1ydqcLdaw00O7lqS1MOT3o0xWZ1v",
-      "arquivos": [
-        {
-          "nome": "02 · Semestre atual — disciplinas e notas",
-          "id": "1Q1dHWPHMjN3lXyegZ-Vol2GV6hpf95mO3gIUe1wJFmA",
-          "link": "https://docs.google.com/spreadsheets/d/1Q1dHWPHMjN3lXyegZ-Vol2GV6hpf95mO3gIUe1wJFmA/edit?usp=drivesdk",
-          "mod": "2026-11-19",
-          "tipo": "application/vnd.google-apps.spreadsheet"
-        }
-      ],
-      "subpastas": [
-        {
-          "nome": "01 — Disciplinas do 1º período",
-          "id": "1sDet3ij7ZAEKFK-XjLj3zAWz5UTb1g-I",
-          "link": "https://drive.google.com/drive/folders/1sDet3ij7ZAEKFK-XjLj3zAWz5UTb1g-I",
-          "arquivos": [],
-          "subpastas": [
-            {
-              "nome": "01 — Anatomia Humana",
-              "id": "1E-DIBkIplDo-7Fnub5So9gJXEucbXJSG",
-              "link": "https://drive.google.com/drive/folders/1E-DIBkIplDo-7Fnub5So9gJXEucbXJSG",
-              "arquivos": [],
-              "subpastas": [
-                {
-                  "nome": "01 — Plano de Ensino e Cronograma",
-                  "id": "18VUyzxidLbAYfDILgGnIyS4a7nktAPl6",
-                  "link": "https://drive.google.com/drive/folders/18VUyzxidLbAYfDILgGnIyS4a7nktAPl6",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "02 — Slides e Materiais das Aulas",
-                  "id": "1Dulwdld4GOpSkd0155Czsk3tyYvJYBBw",
-                  "link": "https://drive.google.com/drive/folders/1Dulwdld4GOpSkd0155Czsk3tyYvJYBBw",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "03 — Anotações das Aulas",
-                  "id": "1iUWgJTHeXi4xtfvaXtbSsxF6_psIkd9l",
-                  "link": "https://drive.google.com/drive/folders/1iUWgJTHeXi4xtfvaXtbSsxF6_psIkd9l",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "04 — Resumos e Mapas Mentais",
-                  "id": "1CHJy0p4jYDpmEum7CYfKYKJSqillJf3x",
-                  "link": "https://drive.google.com/drive/folders/1CHJy0p4jYDpmEum7CYfKYKJSqillJf3x",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "05 — Exercícios e Atividades",
-                  "id": "1Fj8UKQuh3MnKW6_MPilsGX3m8QZr5DJO",
-                  "link": "https://drive.google.com/drive/folders/1Fj8UKQuh3MnKW6_MPilsGX3m8QZr5DJO",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "06 — Provas e Revisões",
-                  "id": "1YlP54RNZ910DmPMxtnCrx9mt003bWeIy",
-                  "link": "https://drive.google.com/drive/folders/1YlP54RNZ910DmPMxtnCrx9mt003bWeIy",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "07 — Trabalhos e Referências",
-                  "id": "1phBFZExdv8Jj60_yk49TtSZ4ZFNY4VUm",
-                  "link": "https://drive.google.com/drive/folders/1phBFZExdv8Jj60_yk49TtSZ4ZFNY4VUm",
-                  "arquivos": [],
-                  "subpastas": []
-                }
-              ]
-            },
-            {
-              "nome": "02 — Biologia Celular, Histologia e Embriologia",
-              "id": "1cDfAiHlKHG-sIEaRCM9GlFuGZu75L8Eo",
-              "link": "https://drive.google.com/drive/folders/1cDfAiHlKHG-sIEaRCM9GlFuGZu75L8Eo",
-              "arquivos": [],
-              "subpastas": [
-                {
-                  "nome": "01 — Plano de Ensino e Cronograma",
-                  "id": "1jzkjAb_Z24h66EL6Ad0Hs2umiokle9T5",
-                  "link": "https://drive.google.com/drive/folders/1jzkjAb_Z24h66EL6Ad0Hs2umiokle9T5",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "02 — Slides e Materiais das Aulas",
-                  "id": "1LhM-CTI3SGnSkiHG10vFahY6NPJuboC7",
-                  "link": "https://drive.google.com/drive/folders/1LhM-CTI3SGnSkiHG10vFahY6NPJuboC7",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "03 — Anotações das Aulas",
-                  "id": "1jGs3UWqa51qcWDlAB0ImnHrMw7wINKkZ",
-                  "link": "https://drive.google.com/drive/folders/1jGs3UWqa51qcWDlAB0ImnHrMw7wINKkZ",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "04 — Resumos e Mapas Mentais",
-                  "id": "1RShjbQMy1r4bUdA64oYPYzPeiZ4ZjPy2",
-                  "link": "https://drive.google.com/drive/folders/1RShjbQMy1r4bUdA64oYPYzPeiZ4ZjPy2",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "05 — Exercícios e Atividades",
-                  "id": "1T5Zuj6tZQwneo0nUVqVWdM_Jn1Wecz_6",
-                  "link": "https://drive.google.com/drive/folders/1T5Zuj6tZQwneo0nUVqVWdM_Jn1Wecz_6",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "06 — Provas e Revisões",
-                  "id": "1Fhlqpy6ebESzC5bEub7SwEOQUEQjnsMg",
-                  "link": "https://drive.google.com/drive/folders/1Fhlqpy6ebESzC5bEub7SwEOQUEQjnsMg",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "07 — Trabalhos e Referências",
-                  "id": "1_6Up3jhvhIVIna5wlbfQgr143nbujcyA",
-                  "link": "https://drive.google.com/drive/folders/1_6Up3jhvhIVIna5wlbfQgr143nbujcyA",
-                  "arquivos": [],
-                  "subpastas": []
-                }
-              ]
-            },
-            {
-              "nome": "03 — Biologia Molecular e Genética",
-              "id": "1ec5VVreaN3HpbbPKgD9Q3qDiA1OTyk2D",
-              "link": "https://drive.google.com/drive/folders/1ec5VVreaN3HpbbPKgD9Q3qDiA1OTyk2D",
-              "arquivos": [],
-              "subpastas": [
-                {
-                  "nome": "01 — Plano de Ensino e Cronograma",
-                  "id": "1nbhGPWK1jIcgIMwz3nQnZ1kZ-gfT5OcU",
-                  "link": "https://drive.google.com/drive/folders/1nbhGPWK1jIcgIMwz3nQnZ1kZ-gfT5OcU",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "02 — Slides e Materiais das Aulas",
-                  "id": "1Qcl4qItH1kl2PsT_JCQnkmnwyRGC5Cia",
-                  "link": "https://drive.google.com/drive/folders/1Qcl4qItH1kl2PsT_JCQnkmnwyRGC5Cia",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "03 — Anotações das Aulas",
-                  "id": "1Pw1_ITIMQlZhZnZ9lWqQQCGz-2YgYgbO",
-                  "link": "https://drive.google.com/drive/folders/1Pw1_ITIMQlZhZnZ9lWqQQCGz-2YgYgbO",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "04 — Resumos e Mapas Mentais",
-                  "id": "1THdKgwxipmSxzxYcbfoR52HODMHlDs8v",
-                  "link": "https://drive.google.com/drive/folders/1THdKgwxipmSxzxYcbfoR52HODMHlDs8v",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "05 — Exercícios e Atividades",
-                  "id": "17u40KKulGX_qkc_ng6gVqBpK7Fhknh41",
-                  "link": "https://drive.google.com/drive/folders/17u40KKulGX_qkc_ng6gVqBpK7Fhknh41",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "06 — Provas e Revisões",
-                  "id": "1UqLO0xEv84X-0afIJxyxTn7TQV5cImmZ",
-                  "link": "https://drive.google.com/drive/folders/1UqLO0xEv84X-0afIJxyxTn7TQV5cImmZ",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "07 — Trabalhos e Referências",
-                  "id": "12leE9IGB49hhV9Y7HdX483s83rxzCj9P",
-                  "link": "https://drive.google.com/drive/folders/12leE9IGB49hhV9Y7HdX483s83rxzCj9P",
-                  "arquivos": [],
-                  "subpastas": []
-                }
-              ]
-            },
-            {
-              "nome": "04 — Epidemiologia e Saúde Pública",
-              "id": "10Y_FsJZTaNSGHoii6mrPFIu2CHOqFCcB",
-              "link": "https://drive.google.com/drive/folders/10Y_FsJZTaNSGHoii6mrPFIu2CHOqFCcB",
-              "arquivos": [],
-              "subpastas": [
-                {
-                  "nome": "01 — Plano de Ensino e Cronograma",
-                  "id": "16Zfw1RkLpZGDYP5sFketd2sjanyMorFz",
-                  "link": "https://drive.google.com/drive/folders/16Zfw1RkLpZGDYP5sFketd2sjanyMorFz",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "02 — Slides e Materiais das Aulas",
-                  "id": "1LjgTiDyTyIS7wlfT8x23i8T-2w26hG3g",
-                  "link": "https://drive.google.com/drive/folders/1LjgTiDyTyIS7wlfT8x23i8T-2w26hG3g",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "03 — Anotações das Aulas",
-                  "id": "1Ncig58kDsOIjDyJ4aJYb-6ZWeRmwAUv3",
-                  "link": "https://drive.google.com/drive/folders/1Ncig58kDsOIjDyJ4aJYb-6ZWeRmwAUv3",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "04 — Resumos e Mapas Mentais",
-                  "id": "1BSn01YSQehtGy2IsT3TptUvWL4mbBa90",
-                  "link": "https://drive.google.com/drive/folders/1BSn01YSQehtGy2IsT3TptUvWL4mbBa90",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "05 — Exercícios e Atividades",
-                  "id": "1NlOJGD4ChdRQE4CtKXxD43-4_Sy5imcM",
-                  "link": "https://drive.google.com/drive/folders/1NlOJGD4ChdRQE4CtKXxD43-4_Sy5imcM",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "06 — Provas e Revisões",
-                  "id": "10bH-YsqwmnPDS6W0jETlKtRFGthEuIwN",
-                  "link": "https://drive.google.com/drive/folders/10bH-YsqwmnPDS6W0jETlKtRFGthEuIwN",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "07 — Trabalhos e Referências",
-                  "id": "1jaLSDCDKXencrsft4j0m8JGS1xzqGUVC",
-                  "link": "https://drive.google.com/drive/folders/1jaLSDCDKXencrsft4j0m8JGS1xzqGUVC",
-                  "arquivos": [],
-                  "subpastas": []
-                }
-              ]
-            },
-            {
-              "nome": "05 — Microbiologia e Imunologia",
-              "id": "1BMuUfmea3V_gWk8MrUCdK-NQpa2XCPr5",
-              "link": "https://drive.google.com/drive/folders/1BMuUfmea3V_gWk8MrUCdK-NQpa2XCPr5",
-              "arquivos": [],
-              "subpastas": [
-                {
-                  "nome": "01 — Plano de Ensino e Cronograma",
-                  "id": "1UALJvcQ9yVtb6TJfoNglLoTMmASBGyLk",
-                  "link": "https://drive.google.com/drive/folders/1UALJvcQ9yVtb6TJfoNglLoTMmASBGyLk",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "02 — Slides e Materiais das Aulas",
-                  "id": "1TTsLl7ftT8Gu5gUxQESvaWAzvizud2Hd",
-                  "link": "https://drive.google.com/drive/folders/1TTsLl7ftT8Gu5gUxQESvaWAzvizud2Hd",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "03 — Anotações das Aulas",
-                  "id": "1sUyVPziRkEej0DEtGLfq5ml1ID5qB6BQ",
-                  "link": "https://drive.google.com/drive/folders/1sUyVPziRkEej0DEtGLfq5ml1ID5qB6BQ",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "04 — Resumos e Mapas Mentais",
-                  "id": "1Lcz8YWRCDkv9FBBhz0FgOt0x2qVbIWVW",
-                  "link": "https://drive.google.com/drive/folders/1Lcz8YWRCDkv9FBBhz0FgOt0x2qVbIWVW",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "05 — Exercícios e Atividades",
-                  "id": "18hJew_PHoulcTtFwtoF3gd5grJrTEW_i",
-                  "link": "https://drive.google.com/drive/folders/18hJew_PHoulcTtFwtoF3gd5grJrTEW_i",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "06 — Provas e Revisões",
-                  "id": "1SREKE4xvOXgqYC_lZFmRuCyqT0MRXMLY",
-                  "link": "https://drive.google.com/drive/folders/1SREKE4xvOXgqYC_lZFmRuCyqT0MRXMLY",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "07 — Trabalhos e Referências",
-                  "id": "1Bqmb7AfYlnV53OW77QgltKPxar0vf-J2",
-                  "link": "https://drive.google.com/drive/folders/1Bqmb7AfYlnV53OW77QgltKPxar0vf-J2",
-                  "arquivos": [],
-                  "subpastas": []
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nome": "03 — PROVAS E REVISÕES",
-      "id": "1GMGRAAYUr832xokDm4PBjjk13NkS9isw",
-      "link": "https://drive.google.com/drive/folders/1GMGRAAYUr832xokDm4PBjjk13NkS9isw",
-      "arquivos": [
-        {
-          "nome": "03 · Provas e revisões",
-          "id": "1DnXG9DzUAwpol3lsXlVuM1NITueCmUUtLrDi9yD0mNE",
-          "link": "https://docs.google.com/spreadsheets/d/1DnXG9DzUAwpol3lsXlVuM1NITueCmUUtLrDi9yD0mNE/edit?usp=drivesdk",
-          "mod": "2026-11-19",
-          "tipo": "application/vnd.google-apps.spreadsheet"
-        }
-      ],
-      "subpastas": [
-        {
-          "nome": "01 — Calendário de Avaliações",
-          "id": "1ufUH8cuIgcZ6Gz_kr3jU74E3iTJWs-S0",
-          "link": "https://drive.google.com/drive/folders/1ufUH8cuIgcZ6Gz_kr3jU74E3iTJWs-S0",
-          "arquivos": [
-            {
-              "nome": "CALENDÁRIO DE PROVAS E REVISÕES — ODONTOLOGIA",
-              "id": "1NQAvRpwHXfpAxYlLS_-6gpuij1G7tPCn9Q5XlwA7_xM",
-              "link": "https://docs.google.com/spreadsheets/d/1NQAvRpwHXfpAxYlLS_-6gpuij1G7tPCn9Q5XlwA7_xM/edit?usp=drivesdk",
-              "mod": "2026-11-13",
-              "tipo": "application/vnd.google-apps.spreadsheet"
-            }
-          ],
-          "subpastas": []
-        },
-        {
-          "nome": "02 — Provas por Disciplina",
-          "id": "174UWvlagVK7UMfJYsyL7HGJwZBegnR8Z",
-          "link": "https://drive.google.com/drive/folders/174UWvlagVK7UMfJYsyL7HGJwZBegnR8Z",
-          "arquivos": [],
-          "subpastas": []
-        },
-        {
-          "nome": "03 — Simulados",
-          "id": "1ih5EzquYLZcPzehKyUmBy-8zDDlNqNi_",
-          "link": "https://drive.google.com/drive/folders/1ih5EzquYLZcPzehKyUmBy-8zDDlNqNi_",
-          "arquivos": [],
-          "subpastas": []
-        },
-        {
-          "nome": "04 — Banco de Questões",
-          "id": "1XDgg58IX_yCOoVj7SY7O7WiwugjTZawD",
-          "link": "https://drive.google.com/drive/folders/1XDgg58IX_yCOoVj7SY7O7WiwugjTZawD",
-          "arquivos": [],
-          "subpastas": []
-        },
-        {
-          "nome": "05 — Revisões para Provas",
-          "id": "1OjjKHDm57RgTU0tft98N86u6d1lh3Uvp",
-          "link": "https://drive.google.com/drive/folders/1OjjKHDm57RgTU0tft98N86u6d1lh3Uvp",
-          "arquivos": [],
-          "subpastas": []
-        },
-        {
-          "nome": "06 — Dúvidas e Conteúdos Pendentes",
-          "id": "1OxZT-ZYnyjw500jlcZcNMZO0wR0KO0au",
-          "link": "https://drive.google.com/drive/folders/1OxZT-ZYnyjw500jlcZcNMZO0wR0KO0au",
-          "arquivos": [],
-          "subpastas": []
-        },
-        {
-          "nome": "07 — Desempenho e Notas",
-          "id": "1fSi7_mTOM9nqtqIE46h4Ma1bxyCTulih",
-          "link": "https://drive.google.com/drive/folders/1fSi7_mTOM9nqtqIE46h4Ma1bxyCTulih",
-          "arquivos": [],
-          "subpastas": []
-        },
-        {
-          "nome": "08 — Planejamento de Estudos",
-          "id": "19S87Cq4Xmcvyy3zfOTypR_YglyhKWkvm",
-          "link": "https://drive.google.com/drive/folders/19S87Cq4Xmcvyy3zfOTypR_YglyhKWkvm",
-          "arquivos": [],
-          "subpastas": []
-        },
-        {
-          "nome": "09 — Conteúdos para Estudar",
-          "id": "1pwZnGRhuRGbAbxjTvzR-rEybor95h7D-",
-          "link": "https://drive.google.com/drive/folders/1pwZnGRhuRGbAbxjTvzR-rEybor95h7D-",
-          "arquivos": [],
-          "subpastas": []
-        }
-      ]
-    },
-    {
-      "nome": "04 — TRABALHOS E SEMINÁRIOS",
-      "id": "1GWDHyuwLHqNq2Y-5rSpQf9Ba3TKqAu3u",
-      "link": "https://drive.google.com/drive/folders/1GWDHyuwLHqNq2Y-5rSpQf9Ba3TKqAu3u",
-      "arquivos": [
-        {
-          "nome": "04 · Trabalhos e seminários",
-          "id": "1d31cEz9GUTLLeLaHa9F1tJS01FLcfB0MJbegR3KBLZQ",
-          "link": "https://docs.google.com/spreadsheets/d/1d31cEz9GUTLLeLaHa9F1tJS01FLcfB0MJbegR3KBLZQ/edit?usp=drivesdk",
-          "mod": "2026-11-19",
-          "tipo": "application/vnd.google-apps.spreadsheet"
-        },
-        {
-          "nome": "GERENCIADOR DE TRABALHOS ACADÊMICOS",
-          "id": "1KS8Fdo5vpeW0nVB5zzd8Z4n9S1GTIl4CdmKDlSbIqxY",
-          "link": "https://docs.google.com/spreadsheets/d/1KS8Fdo5vpeW0nVB5zzd8Z4n9S1GTIl4CdmKDlSbIqxY/edit?usp=drivesdk",
-          "mod": "2026-11-13",
-          "tipo": "application/vnd.google-apps.spreadsheet"
-        }
-      ],
-      "subpastas": [
-        {
-          "nome": "01 — Trabalhos Individuais",
-          "id": "1Li6Vy-eg1XK4sxqOt_cUQfyMtRnR-51T",
-          "link": "https://drive.google.com/drive/folders/1Li6Vy-eg1XK4sxqOt_cUQfyMtRnR-51T",
-          "arquivos": [],
-          "subpastas": []
-        },
-        {
-          "nome": "02 — Trabalhos em Grupo",
-          "id": "1OvVjGze4B5y0uo3d4UJq1kPTYtDyd7CQ",
-          "link": "https://drive.google.com/drive/folders/1OvVjGze4B5y0uo3d4UJq1kPTYtDyd7CQ",
-          "arquivos": [],
-          "subpastas": []
-        },
-        {
-          "nome": "03 — Seminários e Apresentações",
-          "id": "1wSJd6bz0kYZSqxtSV0XEuYO2fknzLDIu",
-          "link": "https://drive.google.com/drive/folders/1wSJd6bz0kYZSqxtSV0XEuYO2fknzLDIu",
-          "arquivos": [
-            {
-              "nome": "MODELO — Seminário e Apresentação",
-              "id": "17UZ1v9kOEgfSpNv_Ux3Kq3YmcRmtfGDptn1VnPNjC30",
-              "link": "https://docs.google.com/document/d/17UZ1v9kOEgfSpNv_Ux3Kq3YmcRmtfGDptn1VnPNjC30/edit?usp=drivesdk",
-              "mod": "2026-11-13",
-              "tipo": "application/vnd.google-apps.document"
-            }
-          ],
-          "subpastas": []
-        },
-        {
-          "nome": "04 — Relatórios Acadêmicos",
-          "id": "1jUi2xRd10vFm6-hISKrAC_8QZ_4fTAbY",
-          "link": "https://drive.google.com/drive/folders/1jUi2xRd10vFm6-hISKrAC_8QZ_4fTAbY",
-          "arquivos": [],
-          "subpastas": []
-        },
-        {
-          "nome": "05 — Projetos Integradores",
-          "id": "1wTryVHJ5uAQfbby6zKLTvOTuwUxtgXFK",
-          "link": "https://drive.google.com/drive/folders/1wTryVHJ5uAQfbby6zKLTvOTuwUxtgXFK",
-          "arquivos": [],
-          "subpastas": []
-        },
-        {
-          "nome": "06 — Pesquisas Científicas",
-          "id": "1XAzZGzKnY8XQgsKZozmbXMFVfyTjyOru",
-          "link": "https://drive.google.com/drive/folders/1XAzZGzKnY8XQgsKZozmbXMFVfyTjyOru",
-          "arquivos": [],
-          "subpastas": []
-        },
-        {
-          "nome": "07 — Trabalhos Entregues",
-          "id": "1hRn83iYTC7gvPucWxJMnXoCre-3sYlPg",
-          "link": "https://drive.google.com/drive/folders/1hRn83iYTC7gvPucWxJMnXoCre-3sYlPg",
-          "arquivos": [],
-          "subpastas": []
-        }
-      ]
-    },
-    {
-      "nome": "05 — BIBLIOTECA DIGITAL",
-      "id": "1tJg7T49xUKPeMKxA3X13CQo4xZ-gidWG",
-      "link": "https://drive.google.com/drive/folders/1tJg7T49xUKPeMKxA3X13CQo4xZ-gidWG",
-      "arquivos": [
-        {
-          "nome": "05 · Biblioteca de odontologia",
-          "id": "1Y_DQe3HHLdDPOQfJFZsEnU-CK_hZJBRdw9ZDnjrT01A",
-          "link": "https://docs.google.com/spreadsheets/d/1Y_DQe3HHLdDPOQfJFZsEnU-CK_hZJBRdw9ZDnjrT01A/edit?usp=drivesdk",
-          "mod": "2026-11-19",
-          "tipo": "application/vnd.google-apps.spreadsheet"
-        },
-        {
-          "nome": "CATÁLOGO DA BIBLIOTECA DIGITAL",
-          "id": "1NhSEvVNlA6hIHRKqiV8s_gNGKCxvW12viQOk9RjS1zs",
-          "link": "https://docs.google.com/spreadsheets/d/1NhSEvVNlA6hIHRKqiV8s_gNGKCxvW12viQOk9RjS1zs/edit?usp=drivesdk",
-          "mod": "2026-11-13",
-          "tipo": "application/vnd.google-apps.spreadsheet"
-        }
-      ],
-      "subpastas": [
-        {
-          "nome": "01 — Livros de Odontologia",
-          "id": "14Yiwt-UmyJzG6ky4vbiOzDNb4mXRmC4T",
-          "link": "https://drive.google.com/drive/folders/14Yiwt-UmyJzG6ky4vbiOzDNb4mXRmC4T",
-          "arquivos": [],
-          "subpastas": []
-        },
-        {
-          "nome": "02 — Anatomia e Histologia",
-          "id": "11dAZky3oQG81KT2UBC-XezJWoSwYnuQT",
-          "link": "https://drive.google.com/drive/folders/11dAZky3oQG81KT2UBC-XezJWoSwYnuQT",
-          "arquivos": [],
-          "subpastas": []
-        },
-        {
-          "nome": "03 — Artigos Científicos",
-          "id": "1pO6hnTxC7j6LJPIQU4NzhzeQv7WeYDah",
-          "link": "https://drive.google.com/drive/folders/1pO6hnTxC7j6LJPIQU4NzhzeQv7WeYDah",
-          "arquivos": [],
-          "subpastas": []
-        },
-        {
-          "nome": "04 — Revistas e Publicações",
-          "id": "1SDo-qlu6wpF3LDjstgmL54_d-DX5oFuR",
-          "link": "https://drive.google.com/drive/folders/1SDo-qlu6wpF3LDjstgmL54_d-DX5oFuR",
-          "arquivos": [],
-          "subpastas": []
-        },
-        {
-          "nome": "05 — Manuais e Protocolos",
-          "id": "1xkXIzrKsPmwU2O7rkI7KHE4BQXwMRmau",
-          "link": "https://drive.google.com/drive/folders/1xkXIzrKsPmwU2O7rkI7KHE4BQXwMRmau",
-          "arquivos": [],
-          "subpastas": []
-        },
-        {
-          "nome": "06 — Atlas e Materiais Visuais",
-          "id": "1ncFpCsFseKuvKhBqmcstqPAjCtIz2fyP",
-          "link": "https://drive.google.com/drive/folders/1ncFpCsFseKuvKhBqmcstqPAjCtIz2fyP",
-          "arquivos": [],
-          "subpastas": []
-        },
-        {
-          "nome": "07 — Referências Bibliográficas",
-          "id": "14J7YnGeg-IKHt2twyQLOd_85H8rRTiTi",
-          "link": "https://drive.google.com/drive/folders/14J7YnGeg-IKHt2twyQLOd_85H8rRTiTi",
-          "arquivos": [],
-          "subpastas": []
-        }
-      ]
-    },
-    {
-      "nome": "06 — LABORATÓRIOS E CLÍNICA",
-      "id": "1S2wGNJ_U_5ycEn5Qyo804h7G-dSpJ3t9",
-      "link": "https://drive.google.com/drive/folders/1S2wGNJ_U_5ycEn5Qyo804h7G-dSpJ3t9",
-      "arquivos": [
-        {
-          "nome": "06 · Laboratório e clínica",
-          "id": "1CWcGf8HWUY6ZDVGv6GqZe4QGnLISkd2qtlUvlAiNRbw",
-          "link": "https://docs.google.com/spreadsheets/d/1CWcGf8HWUY6ZDVGv6GqZe4QGnLISkd2qtlUvlAiNRbw/edit?usp=drivesdk",
-          "mod": "2026-11-19",
-          "tipo": "application/vnd.google-apps.spreadsheet"
-        }
-      ],
-      "subpastas": [
-        {
-          "nome": "01 — Orientações dos Laboratórios",
-          "id": "1a5IOO5BS6evzFQJHlicgcRNWM7lh-nGh",
-          "link": "https://drive.google.com/drive/folders/1a5IOO5BS6evzFQJHlicgcRNWM7lh-nGh",
-          "arquivos": [],
-          "subpastas": []
-        },
-        {
-          "nome": "02 — Aulas Práticas",
-          "id": "1gdtuAB3itN33swZRmLcwK5sU1PizNc1-",
-          "link": "https://drive.google.com/drive/folders/1gdtuAB3itN33swZRmLcwK5sU1PizNc1-",
-          "arquivos": [],
-          "subpastas": []
-        },
-        {
-          "nome": "03 — Materiais e Instrumentais",
-          "id": "1MM4zHRKZ5_L4PRVSw1PXiQbogAzumUPN",
-          "link": "https://drive.google.com/drive/folders/1MM4zHRKZ5_L4PRVSw1PXiQbogAzumUPN",
-          "arquivos": [],
-          "subpastas": []
-        },
-        {
-          "nome": "04 — Biossegurança",
-          "id": "1q1rU79xGWMJTOIxeRSe_q5xJTf8YA3gn",
-          "link": "https://drive.google.com/drive/folders/1q1rU79xGWMJTOIxeRSe_q5xJTf8YA3gn",
-          "arquivos": [],
-          "subpastas": []
-        },
-        {
-          "nome": "05 — Protocolos e Procedimentos",
-          "id": "1nN3gSnXWIPq0svnR8pKibPX0ChgCnoYt",
-          "link": "https://drive.google.com/drive/folders/1nN3gSnXWIPq0svnR8pKibPX0ChgCnoYt",
-          "arquivos": [],
-          "subpastas": []
-        },
-        {
-          "nome": "06 — Avaliações Práticas",
-          "id": "1x2QPFVKl93LL1xsfmDQ6jSOUCkb4Q_eJ",
-          "link": "https://drive.google.com/drive/folders/1x2QPFVKl93LL1xsfmDQ6jSOUCkb4Q_eJ",
-          "arquivos": [],
-          "subpastas": []
-        },
-        {
-          "nome": "07 — Relatórios de Práticas",
-          "id": "1U57qaJiIUgpPDn4wF_OLMDFc-l3KsaSr",
-          "link": "https://drive.google.com/drive/folders/1U57qaJiIUgpPDn4wF_OLMDFc-l3KsaSr",
-          "arquivos": [],
-          "subpastas": []
-        }
-      ]
-    },
-    {
-      "nome": "07 — CERTIFICADOS E EVENTOS",
-      "id": "1jTGSUyxx3wJA9b0MxhX_EaF56QkuFfdM",
-      "link": "https://drive.google.com/drive/folders/1jTGSUyxx3wJA9b0MxhX_EaF56QkuFfdM",
-      "arquivos": [
-        {
-          "nome": "07 · Certificados e horas complementares",
-          "id": "1Ep9kcWLowdKgNGZWUH7bpVr3-alTGtv_LzvHt3GBT0I",
-          "link": "https://docs.google.com/spreadsheets/d/1Ep9kcWLowdKgNGZWUH7bpVr3-alTGtv_LzvHt3GBT0I/edit?usp=drivesdk",
-          "mod": "2026-11-19",
-          "tipo": "application/vnd.google-apps.spreadsheet"
-        }
-      ],
-      "subpastas": [
-        {
-          "nome": "01 — Congressos e Simpósios",
-          "id": "1YOmMGGS11Vn_KsEQs1HZO_xjcLkNpFgc",
-          "link": "https://drive.google.com/drive/folders/1YOmMGGS11Vn_KsEQs1HZO_xjcLkNpFgc",
-          "arquivos": [],
-          "subpastas": []
-        },
-        {
-          "nome": "02 — Palestras e Workshops",
-          "id": "1M6U2hpVXkGKQOTew2cUo9R58wJSrwxBE",
-          "link": "https://drive.google.com/drive/folders/1M6U2hpVXkGKQOTew2cUo9R58wJSrwxBE",
-          "arquivos": [],
-          "subpastas": []
-        },
-        {
-          "nome": "03 — Cursos e Capacitações",
-          "id": "1Osa9f02rnqyB9iPnU1cwuX6AInbQKqRk",
-          "link": "https://drive.google.com/drive/folders/1Osa9f02rnqyB9iPnU1cwuX6AInbQKqRk",
-          "arquivos": [],
-          "subpastas": []
-        },
-        {
-          "nome": "04 — Certificados",
-          "id": "1uodwQuyTP9Kip_t528vJU4fIdBtfaHlr",
-          "link": "https://drive.google.com/drive/folders/1uodwQuyTP9Kip_t528vJU4fIdBtfaHlr",
-          "arquivos": [],
-          "subpastas": []
-        },
-        {
-          "nome": "05 — Atividades Complementares",
-          "id": "1eSulHKxN9D7NAKq8Ot76NdqlJBvFSgD6",
-          "link": "https://drive.google.com/drive/folders/1eSulHKxN9D7NAKq8Ot76NdqlJBvFSgD6",
-          "arquivos": [],
-          "subpastas": []
-        },
-        {
-          "nome": "06 — Comprovantes e Declarações",
-          "id": "1V20mEtUjWTmogwmUKj22dcyY5xWZuSGN",
-          "link": "https://drive.google.com/drive/folders/1V20mEtUjWTmogwmUKj22dcyY5xWZuSGN",
-          "arquivos": [],
-          "subpastas": []
-        },
-        {
-          "nome": "07 — Controle de Horas Complementares",
-          "id": "1sY8UWVWJnawHIBlGSDYDwh0ONXFaZrLI",
-          "link": "https://drive.google.com/drive/folders/1sY8UWVWJnawHIBlGSDYDwh0ONXFaZrLI",
-          "arquivos": [
-            {
-              "nome": "Atalho — PAINEL DE HORAS E TRAJETÓRIA",
-              "id": "1PuAkX62Qx0Vr8NPhhY0lEQ1QZWjYHrfm",
-              "link": "https://drive.google.com/file/d/1PuAkX62Qx0Vr8NPhhY0lEQ1QZWjYHrfm/view?usp=drivesdk",
-              "mod": "2026-11-13",
-              "tipo": "application/vnd.google-apps.shortcut"
-            }
-          ],
-          "subpastas": []
-        }
-      ]
-    },
-    {
-      "nome": "08 — ESTÁGIOS E CARREIRA",
-      "id": "1sSlzbMCxMFLOucAOX97gnmx8USO0qgO6",
-      "link": "https://drive.google.com/drive/folders/1sSlzbMCxMFLOucAOX97gnmx8USO0qgO6",
-      "arquivos": [
-        {
-          "nome": "08 · Estágios e carreira",
-          "id": "1gJOTgG8WwWTsayA-zrwb27WitiTIhWPtQeGWN4CcgR0",
-          "link": "https://docs.google.com/spreadsheets/d/1gJOTgG8WwWTsayA-zrwb27WitiTIhWPtQeGWN4CcgR0/edit?usp=drivesdk",
-          "mod": "2026-11-19",
-          "tipo": "application/vnd.google-apps.spreadsheet"
-        }
-      ],
-      "subpastas": [
-        {
-          "nome": "01 — ORIENTAÇÕES",
-          "id": "1VzbJozscf1b7phUn3WAriNVvL4X8LBml",
-          "link": "https://drive.google.com/drive/folders/1VzbJozscf1b7phUn3WAriNVvL4X8LBml",
-          "arquivos": [],
-          "subpastas": []
-        },
-        {
-          "nome": "02 — ATIVIDADES PRÁTICAS",
-          "id": "1zbguUEMW_jGWXP3qHt1H37ORVoQZaPKV",
-          "link": "https://drive.google.com/drive/folders/1zbguUEMW_jGWXP3qHt1H37ORVoQZaPKV",
-          "arquivos": [],
-          "subpastas": []
-        },
-        {
-          "nome": "03 — RELATÓRIOS",
-          "id": "1Y6RCBn1YYg2J0gLCocpLPwtBWwe3js9J",
-          "link": "https://drive.google.com/drive/folders/1Y6RCBn1YYg2J0gLCocpLPwtBWwe3js9J",
-          "arquivos": [
-            {
-              "nome": "Atalho — PAINEL DE HORAS E TRAJETÓRIA",
-              "id": "1300x7D7V360VlU2tVm9GbTuYHjp0I2JX",
-              "link": "https://drive.google.com/file/d/1300x7D7V360VlU2tVm9GbTuYHjp0I2JX/view?usp=drivesdk",
-              "mod": "2026-11-13",
-              "tipo": "application/vnd.google-apps.shortcut"
-            },
-            {
-              "nome": "MODELO — Relatório de Práticas e Estágio",
-              "id": "1sL3y1PQmpBJRPW_MyN8qo7Q-GDCK0PSiHYCNslzUyvw",
-              "link": "https://docs.google.com/document/d/1sL3y1PQmpBJRPW_MyN8qo7Q-GDCK0PSiHYCNslzUyvw/edit?usp=drivesdk",
-              "mod": "2026-11-13",
-              "tipo": "application/vnd.google-apps.document"
-            }
-          ],
-          "subpastas": []
-        },
-        {
-          "nome": "04 — COMPROVANTES",
-          "id": "1BOFCXpQg3KAkIvrCfjG8m-wuiRUXODeZ",
-          "link": "https://drive.google.com/drive/folders/1BOFCXpQg3KAkIvrCfjG8m-wuiRUXODeZ",
-          "arquivos": [],
-          "subpastas": []
-        }
-      ]
-    },
-    {
-      "nome": "09 — SEMESTRES CONCLUÍDOS",
-      "id": "1HyV_Q4vawGiIcjLa7gejDlSaa_iDjKLa",
-      "link": "https://drive.google.com/drive/folders/1HyV_Q4vawGiIcjLa7gejDlSaa_iDjKLa",
-      "arquivos": [
-        {
-          "nome": "09 · Semestres concluídos",
-          "id": "1i2mV_tLflgKkiKe0316Jz1yoL7522jEj_wOLESYbQZ0",
-          "link": "https://docs.google.com/spreadsheets/d/1i2mV_tLflgKkiKe0316Jz1yoL7522jEj_wOLESYbQZ0/edit?usp=drivesdk",
-          "mod": "2026-11-19",
-          "tipo": "application/vnd.google-apps.spreadsheet"
-        },
-        {
-          "nome": "Atalho — PAINEL DE HORAS E TRAJETÓRIA",
-          "id": "1GGjc2gRArYOBXsI-SHQIrmoNrhqODcZV",
-          "link": "https://drive.google.com/file/d/1GGjc2gRArYOBXsI-SHQIrmoNrhqODcZV/view?usp=drivesdk",
-          "mod": "2026-11-13",
-          "tipo": "application/vnd.google-apps.shortcut"
-        }
-      ],
-      "subpastas": [
-        {
-          "nome": "01 — SEMESTRES CONCLUÍDOS",
-          "id": "1AEG2itbUaTtQ0s3IuszaBVZPJSxPtwB2",
-          "link": "https://drive.google.com/drive/folders/1AEG2itbUaTtQ0s3IuszaBVZPJSxPtwB2",
-          "arquivos": [],
-          "subpastas": []
-        },
-        {
-          "nome": "02 — TRABALHOS ANTIGOS",
-          "id": "1QscPd8IFquSS4yDFnrlymNa022dl_E-0",
-          "link": "https://drive.google.com/drive/folders/1QscPd8IFquSS4yDFnrlymNa022dl_E-0",
-          "arquivos": [],
-          "subpastas": []
-        },
-        {
-          "nome": "03 — DOCUMENTOS ARQUIVADOS",
-          "id": "1yGt3btFUpeLchdBZO-dyo_Mmv-6PxYXX",
-          "link": "https://drive.google.com/drive/folders/1yGt3btFUpeLchdBZO-dyo_Mmv-6PxYXX",
-          "arquivos": [],
-          "subpastas": []
-        },
-        {
-          "nome": "04 — ESTRUTURAS ANTIGAS",
-          "id": "1QAldpeit4QUYuTo0CYSjeRrRNVoi5Van",
-          "link": "https://drive.google.com/drive/folders/1QAldpeit4QUYuTo0CYSjeRrRNVoi5Van",
-          "arquivos": [
-            {
-              "nome": "PAINEL ACADÊMICO — versão original de 29/10 (substituída)",
-              "id": "1yEtvGIrgurcewa-16DYkZg2zbwIftj3a9Yz1EUT0HKA",
-              "link": "https://docs.google.com/document/d/1yEtvGIrgurcewa-16DYkZg2zbwIftj3a9Yz1EUT0HKA/edit?usp=drivesdk",
-              "mod": "2026-11-13",
-              "tipo": "application/vnd.google-apps.document"
-            }
-          ],
-          "subpastas": [
-            {
-              "nome": "01 — Anatomia I",
-              "id": "12KzM6Y-VhxDXq9uhgQCHMfSt-N8pAf_l",
-              "link": "https://drive.google.com/drive/folders/12KzM6Y-VhxDXq9uhgQCHMfSt-N8pAf_l",
-              "arquivos": [],
-              "subpastas": [
-                {
-                  "nome": "01 — Plano de Ensino e Cronograma",
-                  "id": "12D9nPLcatZpt2HRAfxyoLfd5qf-xQuWn",
-                  "link": "https://drive.google.com/drive/folders/12D9nPLcatZpt2HRAfxyoLfd5qf-xQuWn",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "02 — Slides e Materiais das Aulas",
-                  "id": "13WXefMUQjNncS_NZyFVrztY756N66LQI",
-                  "link": "https://drive.google.com/drive/folders/13WXefMUQjNncS_NZyFVrztY756N66LQI",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "03 — Anotações das Aulas",
-                  "id": "1yOAP4GCVCnVtBzIVKm7OiA3UFWX7Ixvg",
-                  "link": "https://drive.google.com/drive/folders/1yOAP4GCVCnVtBzIVKm7OiA3UFWX7Ixvg",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "04 — Resumos e Mapas Mentais",
-                  "id": "1uU6wgkYVOGW1SqcfPfeglTRtCg4dXfk7",
-                  "link": "https://drive.google.com/drive/folders/1uU6wgkYVOGW1SqcfPfeglTRtCg4dXfk7",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "05 — Exercícios e Atividades",
-                  "id": "1OJiqPrbDiOdogDhTItqVwOLyTiCgaG3I",
-                  "link": "https://drive.google.com/drive/folders/1OJiqPrbDiOdogDhTItqVwOLyTiCgaG3I",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "06 — Provas e Revisões",
-                  "id": "1efAyeO1LPXky93iMLfVWFstozoWBtdCY",
-                  "link": "https://drive.google.com/drive/folders/1efAyeO1LPXky93iMLfVWFstozoWBtdCY",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "07 — Trabalhos e Referências",
-                  "id": "1JskDrpzGmm-YHwp98K9jVgZOnRPZuxpz",
-                  "link": "https://drive.google.com/drive/folders/1JskDrpzGmm-YHwp98K9jVgZOnRPZuxpz",
-                  "arquivos": [],
-                  "subpastas": []
-                }
-              ]
-            },
-            {
-              "nome": "02 — Bioquímica I",
-              "id": "1GdaPGwayj0T5e_W3dWxLtoJMRgER5W8X",
-              "link": "https://drive.google.com/drive/folders/1GdaPGwayj0T5e_W3dWxLtoJMRgER5W8X",
-              "arquivos": [],
-              "subpastas": [
-                {
-                  "nome": "01 — Plano de Ensino e Cronograma",
-                  "id": "18sXh2ft2NSw-p2iS5sa-j8URjbYmaKs6",
-                  "link": "https://drive.google.com/drive/folders/18sXh2ft2NSw-p2iS5sa-j8URjbYmaKs6",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "02 — Slides e Materiais das Aulas",
-                  "id": "13xuvLaJvvNiJ0iTe_TfQz9J0eIIiaU9b",
-                  "link": "https://drive.google.com/drive/folders/13xuvLaJvvNiJ0iTe_TfQz9J0eIIiaU9b",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "03 — Anotações das Aulas",
-                  "id": "1oU5aTHwfZF8li19Vs4izZIQDQOeI6oKt",
-                  "link": "https://drive.google.com/drive/folders/1oU5aTHwfZF8li19Vs4izZIQDQOeI6oKt",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "04 — Resumos e Mapas Mentais",
-                  "id": "1CMgOoiusWUGLmaCQN8_eOC2hBldgLFRp",
-                  "link": "https://drive.google.com/drive/folders/1CMgOoiusWUGLmaCQN8_eOC2hBldgLFRp",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "05 — Exercícios e Atividades",
-                  "id": "11QzFrXm82UOrRE7OGPbM4-JwCvEuPCgM",
-                  "link": "https://drive.google.com/drive/folders/11QzFrXm82UOrRE7OGPbM4-JwCvEuPCgM",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "06 — Provas e Revisões",
-                  "id": "1W9zS5lxoKBXIbPatpmo2g-LU-gN4CFfz",
-                  "link": "https://drive.google.com/drive/folders/1W9zS5lxoKBXIbPatpmo2g-LU-gN4CFfz",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "07 — Trabalhos e Referências",
-                  "id": "1LAKJpiH0I5WgG00O6rNl279qT8FXXauH",
-                  "link": "https://drive.google.com/drive/folders/1LAKJpiH0I5WgG00O6rNl279qT8FXXauH",
-                  "arquivos": [],
-                  "subpastas": []
-                }
-              ]
-            },
-            {
-              "nome": "03 — Histologia e Embriologia I",
-              "id": "1L535x_70g5GDpl4vv7Homuj9wdiQC5-f",
-              "link": "https://drive.google.com/drive/folders/1L535x_70g5GDpl4vv7Homuj9wdiQC5-f",
-              "arquivos": [],
-              "subpastas": [
-                {
-                  "nome": "01 — Plano de Ensino e Cronograma",
-                  "id": "1TMdAUiCEbO9_3sSlHTRagZ_VG75r6eMn",
-                  "link": "https://drive.google.com/drive/folders/1TMdAUiCEbO9_3sSlHTRagZ_VG75r6eMn",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "02 — Slides e Materiais das Aulas",
-                  "id": "1f6KVNKtljpXTrXWtSD2Oum-undhhL5Wi",
-                  "link": "https://drive.google.com/drive/folders/1f6KVNKtljpXTrXWtSD2Oum-undhhL5Wi",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "03 — Anotações das Aulas",
-                  "id": "1BwtUDvCrsxywOra7JqJRykzlvsebzGzy",
-                  "link": "https://drive.google.com/drive/folders/1BwtUDvCrsxywOra7JqJRykzlvsebzGzy",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "04 — Resumos e Mapas Mentais",
-                  "id": "1i5iwJXkJGDZMNQOJdlxYS1aeKDlVd3N9",
-                  "link": "https://drive.google.com/drive/folders/1i5iwJXkJGDZMNQOJdlxYS1aeKDlVd3N9",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "05 — Exercícios e Atividades",
-                  "id": "1JcWCoGecAUHXqvNQSa3uhElcwH_PXShM",
-                  "link": "https://drive.google.com/drive/folders/1JcWCoGecAUHXqvNQSa3uhElcwH_PXShM",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "06 — Provas e Revisões",
-                  "id": "1DucAmrWzFEvK24LQUaD017GuUnMd-LXc",
-                  "link": "https://drive.google.com/drive/folders/1DucAmrWzFEvK24LQUaD017GuUnMd-LXc",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "07 — Trabalhos e Referências",
-                  "id": "1WKPdKbYmcPx_DCSpEQao-8gOskBG3lqd",
-                  "link": "https://drive.google.com/drive/folders/1WKPdKbYmcPx_DCSpEQao-8gOskBG3lqd",
-                  "arquivos": [],
-                  "subpastas": []
-                }
-              ]
-            },
-            {
-              "nome": "04 — Leitura e Redação Científicas",
-              "id": "1Zwi0T9Hg8kX0L6X8NJ6v12jhg3P5mHsC",
-              "link": "https://drive.google.com/drive/folders/1Zwi0T9Hg8kX0L6X8NJ6v12jhg3P5mHsC",
-              "arquivos": [],
-              "subpastas": [
-                {
-                  "nome": "01 — Plano de Ensino e Cronograma",
-                  "id": "1Wu_D2BGzwYBP7jy7M4RPD_-T_HgI7KD2",
-                  "link": "https://drive.google.com/drive/folders/1Wu_D2BGzwYBP7jy7M4RPD_-T_HgI7KD2",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "02 — Slides e Materiais das Aulas",
-                  "id": "1JOazB0ZG-78MEWnZEwiFUWnR1Q9CEjpB",
-                  "link": "https://drive.google.com/drive/folders/1JOazB0ZG-78MEWnZEwiFUWnR1Q9CEjpB",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "03 — Anotações das Aulas",
-                  "id": "1v8EHboXLGyVs6t6AejfrI658DzxAUmSD",
-                  "link": "https://drive.google.com/drive/folders/1v8EHboXLGyVs6t6AejfrI658DzxAUmSD",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "04 — Resumos e Mapas Mentais",
-                  "id": "14B_o-XyVzUyN1-fuJYL47e_BjUv0uhJW",
-                  "link": "https://drive.google.com/drive/folders/14B_o-XyVzUyN1-fuJYL47e_BjUv0uhJW",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "05 — Exercícios e Atividades",
-                  "id": "1rAPENdlBsV_RbOrW-uwZPxs4PQQLqUJx",
-                  "link": "https://drive.google.com/drive/folders/1rAPENdlBsV_RbOrW-uwZPxs4PQQLqUJx",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "06 — Provas e Revisões",
-                  "id": "1kFazT-7FUH6zqH6A8hDkALXsQS4ZKDWB",
-                  "link": "https://drive.google.com/drive/folders/1kFazT-7FUH6zqH6A8hDkALXsQS4ZKDWB",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "07 — Trabalhos e Referências",
-                  "id": "1de5yioiFDrClRWo4IcxL2cIyFi0WlXLh",
-                  "link": "https://drive.google.com/drive/folders/1de5yioiFDrClRWo4IcxL2cIyFi0WlXLh",
-                  "arquivos": [],
-                  "subpastas": []
-                }
-              ]
-            },
-            {
-              "nome": "05 — Psicologia Aplicada a Odontologia",
-              "id": "1vi4wn6yqkTjuC-A7OUtjCXTkjStIatlr",
-              "link": "https://drive.google.com/drive/folders/1vi4wn6yqkTjuC-A7OUtjCXTkjStIatlr",
-              "arquivos": [],
-              "subpastas": [
-                {
-                  "nome": "01 — Plano de Ensino e Cronograma",
-                  "id": "18-2qfyxBnXV9fCDTS1ryr3Y81zPhbQqn",
-                  "link": "https://drive.google.com/drive/folders/18-2qfyxBnXV9fCDTS1ryr3Y81zPhbQqn",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "02 — Slides e Materiais das Aulas",
-                  "id": "13L2Rg0mBMs9CPfwyBRFluCeHY8qz4WpR",
-                  "link": "https://drive.google.com/drive/folders/13L2Rg0mBMs9CPfwyBRFluCeHY8qz4WpR",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "03 — Anotações das Aulas",
-                  "id": "1eBL_jUViZYUbxXwQGE0K8lApRSgT52QO",
-                  "link": "https://drive.google.com/drive/folders/1eBL_jUViZYUbxXwQGE0K8lApRSgT52QO",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "04 — Resumos e Mapas Mentais",
-                  "id": "1sbb2DmrLlZ8u5NyTg83Yj-oHCSwqTe6O",
-                  "link": "https://drive.google.com/drive/folders/1sbb2DmrLlZ8u5NyTg83Yj-oHCSwqTe6O",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "05 — Exercícios e Atividades",
-                  "id": "12Rf36Fknz9vM1c0n9o1Vma_YkWVi5otS",
-                  "link": "https://drive.google.com/drive/folders/12Rf36Fknz9vM1c0n9o1Vma_YkWVi5otS",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "06 — Provas e Revisões",
-                  "id": "1GlNtHjD_EyI4hGmobL8YfO9HkHvRyKHe",
-                  "link": "https://drive.google.com/drive/folders/1GlNtHjD_EyI4hGmobL8YfO9HkHvRyKHe",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "07 — Trabalhos e Referências",
-                  "id": "1U-rt8l8BR6yPOxHUnmAs0VWAIwVjSE5C",
-                  "link": "https://drive.google.com/drive/folders/1U-rt8l8BR6yPOxHUnmAs0VWAIwVjSE5C",
-                  "arquivos": [],
-                  "subpastas": []
-                }
-              ]
-            },
-            {
-              "nome": "06 — Microbiologia e Imunologia I",
-              "id": "1qSqOotlwjrfl4iCAurtQpaOL2C1jjc0R",
-              "link": "https://drive.google.com/drive/folders/1qSqOotlwjrfl4iCAurtQpaOL2C1jjc0R",
-              "arquivos": [],
-              "subpastas": [
-                {
-                  "nome": "01 — Plano de Ensino e Cronograma",
-                  "id": "1liWU5AZvZ3hjzhH0rItpXx35nXlr0YTN",
-                  "link": "https://drive.google.com/drive/folders/1liWU5AZvZ3hjzhH0rItpXx35nXlr0YTN",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "02 — Slides e Materiais das Aulas",
-                  "id": "1Cl-BzU94XlEo7zOHUor78Iuo4iubUZ2M",
-                  "link": "https://drive.google.com/drive/folders/1Cl-BzU94XlEo7zOHUor78Iuo4iubUZ2M",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "03 — Anotações das Aulas",
-                  "id": "1AuojJdQqMm7LgqiD7mb5MSWRYAgqrO14",
-                  "link": "https://drive.google.com/drive/folders/1AuojJdQqMm7LgqiD7mb5MSWRYAgqrO14",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "04 — Resumos e Mapas Mentais",
-                  "id": "1zy-u1xmH4nlqIdG1zfmAy74oQYss9gAJ",
-                  "link": "https://drive.google.com/drive/folders/1zy-u1xmH4nlqIdG1zfmAy74oQYss9gAJ",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "05 — Exercícios e Atividades",
-                  "id": "1P2VfVP_y4EhcyKY0xqy7gsvBmeYXvCzI",
-                  "link": "https://drive.google.com/drive/folders/1P2VfVP_y4EhcyKY0xqy7gsvBmeYXvCzI",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "06 — Provas e Revisões",
-                  "id": "1_vt7lHUvJ0tIoAIIV3-8ga6gMvngK6ze",
-                  "link": "https://drive.google.com/drive/folders/1_vt7lHUvJ0tIoAIIV3-8ga6gMvngK6ze",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "07 — Trabalhos e Referências",
-                  "id": "1NM24908RY25a8wBUWxJpTKArJ5rPIxbE",
-                  "link": "https://drive.google.com/drive/folders/1NM24908RY25a8wBUWxJpTKArJ5rPIxbE",
-                  "arquivos": [],
-                  "subpastas": []
-                }
-              ]
-            },
-            {
-              "nome": "07 — Sociologia e Antropologia dos Proc. de Saúde e Doença",
-              "id": "1aclJ-ZHVwFiGh0R7m_vuOjbrKpoI4oB4",
-              "link": "https://drive.google.com/drive/folders/1aclJ-ZHVwFiGh0R7m_vuOjbrKpoI4oB4",
-              "arquivos": [],
-              "subpastas": [
-                {
-                  "nome": "01 — Plano de Ensino e Cronograma",
-                  "id": "1cFnzSDMcrCz8Y0-vfB6Fsq-2aMtlhA1m",
-                  "link": "https://drive.google.com/drive/folders/1cFnzSDMcrCz8Y0-vfB6Fsq-2aMtlhA1m",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "02 — Slides e Materiais das Aulas",
-                  "id": "1062iBBZrk-MqOsZtZRzTb2LERtOyj1WL",
-                  "link": "https://drive.google.com/drive/folders/1062iBBZrk-MqOsZtZRzTb2LERtOyj1WL",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "03 — Anotações das Aulas",
-                  "id": "1qyJ8iF4fHEDW5WlkrYuCnv_ECqI_oey7",
-                  "link": "https://drive.google.com/drive/folders/1qyJ8iF4fHEDW5WlkrYuCnv_ECqI_oey7",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "04 — Resumos e Mapas Mentais",
-                  "id": "1p9x5JlM4NLA7nRWHUbEoWGgiViC9nsnf",
-                  "link": "https://drive.google.com/drive/folders/1p9x5JlM4NLA7nRWHUbEoWGgiViC9nsnf",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "05 — Exercícios e Atividades",
-                  "id": "1qIPPkV_hVpdZ-0mgEDSQv3ILMZkrAQq3",
-                  "link": "https://drive.google.com/drive/folders/1qIPPkV_hVpdZ-0mgEDSQv3ILMZkrAQq3",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "06 — Provas e Revisões",
-                  "id": "1sFEqNST6cAj7M3BZLrzho-2m7YjT8f3c",
-                  "link": "https://drive.google.com/drive/folders/1sFEqNST6cAj7M3BZLrzho-2m7YjT8f3c",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "07 — Trabalhos e Referências",
-                  "id": "1HnP0XoFm8mmiaMzWOEXmaZKeSoJ_G0l3",
-                  "link": "https://drive.google.com/drive/folders/1HnP0XoFm8mmiaMzWOEXmaZKeSoJ_G0l3",
-                  "arquivos": [],
-                  "subpastas": []
-                }
-              ]
-            },
-            {
-              "nome": "08 — Estágio Supervisionado — MISC I",
-              "id": "1sW5knx2ckV45qFKpMD9fNimgG1kh7uh7",
-              "link": "https://drive.google.com/drive/folders/1sW5knx2ckV45qFKpMD9fNimgG1kh7uh7",
-              "arquivos": [],
-              "subpastas": [
-                {
-                  "nome": "01 — Plano de Ensino e Cronograma",
-                  "id": "1mVT9iuoOvbacCyi7lOHu-TObzBHWQNWp",
-                  "link": "https://drive.google.com/drive/folders/1mVT9iuoOvbacCyi7lOHu-TObzBHWQNWp",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "02 — Slides e Materiais das Aulas",
-                  "id": "1f-9UbRKtzASTKYOFtXg_N_p8wogJntI-",
-                  "link": "https://drive.google.com/drive/folders/1f-9UbRKtzASTKYOFtXg_N_p8wogJntI-",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "03 — Anotações das Aulas",
-                  "id": "1msPgLgTzys6YQsc9Z60QZ_xBD-lcMyES",
-                  "link": "https://drive.google.com/drive/folders/1msPgLgTzys6YQsc9Z60QZ_xBD-lcMyES",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "04 — Resumos e Mapas Mentais",
-                  "id": "1e6PbjTKp9NrN6wIpjmvb9XGi85VZqjwA",
-                  "link": "https://drive.google.com/drive/folders/1e6PbjTKp9NrN6wIpjmvb9XGi85VZqjwA",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "05 — Exercícios e Atividades",
-                  "id": "14JRH27n6Y2zLOoh9MBE3daQo7Ma8Gt9p",
-                  "link": "https://drive.google.com/drive/folders/14JRH27n6Y2zLOoh9MBE3daQo7Ma8Gt9p",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "06 — Provas e Revisões",
-                  "id": "1d2w8rFc6Cux0EsPpRUHOsJSxg3ptMuSh",
-                  "link": "https://drive.google.com/drive/folders/1d2w8rFc6Cux0EsPpRUHOsJSxg3ptMuSh",
-                  "arquivos": [],
-                  "subpastas": []
-                },
-                {
-                  "nome": "07 — Trabalhos e Referências",
-                  "id": "17Y07G1_MyoBGYUap1TAX96tOsJoYZ0rr",
-                  "link": "https://drive.google.com/drive/folders/17Y07G1_MyoBGYUap1TAX96tOsJoYZ0rr",
-                  "arquivos": [],
-                  "subpastas": []
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nome": "10 — FINANCEIRO ACADÊMICO",
-      "id": "1-QGSZLcvrXLHanM72_61jsUNYmNKmtRw",
-      "link": "https://drive.google.com/drive/folders/1-QGSZLcvrXLHanM72_61jsUNYmNKmtRw",
-      "arquivos": [
-        {
-          "nome": "10 · Financeiro acadêmico",
-          "id": "1PGiISSdUClj35Y1eR6PNvN02bs7GilV-qIVeVgSyCus",
-          "link": "https://docs.google.com/spreadsheets/d/1PGiISSdUClj35Y1eR6PNvN02bs7GilV-qIVeVgSyCus/edit?usp=drivesdk",
-          "mod": "2026-11-19",
-          "tipo": "application/vnd.google-apps.spreadsheet"
-        }
-      ],
-      "subpastas": [
-        {
-          "nome": "01 — MENSALIDADES",
-          "id": "1vx3936Wc-b7yuwsDqqff73cnSrcw3IQ8",
-          "link": "https://drive.google.com/drive/folders/1vx3936Wc-b7yuwsDqqff73cnSrcw3IQ8",
-          "arquivos": [
-            {
-              "nome": "Atalho — PAINEL DE HORAS E TRAJETÓRIA",
-              "id": "1oMvzk0VOlbGpAtiEIu2phlXfh3kHOSjq",
-              "link": "https://drive.google.com/file/d/1oMvzk0VOlbGpAtiEIu2phlXfh3kHOSjq/view?usp=drivesdk",
-              "mod": "2026-11-13",
-              "tipo": "application/vnd.google-apps.shortcut"
-            }
-          ],
-          "subpastas": []
-        },
-        {
-          "nome": "02 — COMPROVANTES DE PAGAMENTO",
-          "id": "1CDo2yaUkh74DWLvu_Mw7UWsep89A_qVX",
-          "link": "https://drive.google.com/drive/folders/1CDo2yaUkh74DWLvu_Mw7UWsep89A_qVX",
-          "arquivos": [
-            {
-              "nome": "Recibo UNIFEB — mensalidade jan-2027 — R$ 1.102,40 — pago em 26-10-2026 (Getnet crédito).pdf",
-              "id": "1aaxrcmavFfCc0HiaUupZYxcvTY2LNM4V",
-              "link": "https://drive.google.com/file/d/1aaxrcmavFfCc0HiaUupZYxcvTY2LNM4V/view?usp=drivesdk",
-              "mod": "2026-11-19",
-              "tipo": "application/pdf"
-            }
-          ],
-          "subpastas": []
-        },
-        {
-          "nome": "03 — BOLSAS E DESCONTOS",
-          "id": "1NRofGPJIMNaweEOSIonP1X41eJtC21vL",
-          "link": "https://drive.google.com/drive/folders/1NRofGPJIMNaweEOSIonP1X41eJtC21vL",
-          "arquivos": [],
-          "subpastas": []
-        },
-        {
-          "nome": "04 — PLANEJAMENTO FINANCEIRO",
-          "id": "14y1lvZqiqt_jCn-GOEJAMP09VsRNDHFf",
-          "link": "https://drive.google.com/drive/folders/14y1lvZqiqt_jCn-GOEJAMP09VsRNDHFf",
-          "arquivos": [],
-          "subpastas": []
-        }
-      ]
+      "subpastas": []
     },
     {
       "nome": "11 — RECEBIDOS DA INSTITUIÇÃO (documentos antigos)",
@@ -2127,19 +555,881 @@
       ]
     },
     {
-      "nome": "Formatura 2026 — Telão",
-      "id": "1yuVvMj4eVMOrhhTRGpbNLmWmilqcuBmV",
-      "link": "https://drive.google.com/drive/folders/1yuVvMj4eVMOrhhTRGpbNLmWmilqcuBmV",
+      "nome": "10 — FINANCEIRO ACADÊMICO",
+      "id": "1-QGSZLcvrXLHanM72_61jsUNYmNKmtRw",
+      "link": "https://drive.google.com/drive/folders/1-QGSZLcvrXLHanM72_61jsUNYmNKmtRw",
       "arquivos": [
         {
-          "nome": "Telão — Formatura Darcy 2026 (18 telas).pdf",
-          "id": "1WtB2Xt1NJEp9OzvNcUaTMSAxXaKq7d-r",
-          "link": "https://drive.google.com/file/d/1WtB2Xt1NJEp9OzvNcUaTMSAxXaKq7d-r/view?usp=drivesdk",
-          "mod": "2026-11-20",
-          "tipo": "application/pdf"
+          "nome": "10 · Financeiro acadêmico",
+          "id": "1PGiISSdUClj35Y1eR6PNvN02bs7GilV-qIVeVgSyCus",
+          "link": "https://docs.google.com/spreadsheets/d/1PGiISSdUClj35Y1eR6PNvN02bs7GilV-qIVeVgSyCus/edit?usp=drivesdk",
+          "mod": "2026-11-19",
+          "tipo": "application/vnd.google-apps.spreadsheet"
         }
       ],
-      "subpastas": []
+      "subpastas": [
+        {
+          "nome": "04 — PLANEJAMENTO FINANCEIRO",
+          "id": "14y1lvZqiqt_jCn-GOEJAMP09VsRNDHFf",
+          "link": "https://drive.google.com/drive/folders/14y1lvZqiqt_jCn-GOEJAMP09VsRNDHFf",
+          "arquivos": [],
+          "subpastas": []
+        },
+        {
+          "nome": "03 — BOLSAS E DESCONTOS",
+          "id": "1NRofGPJIMNaweEOSIonP1X41eJtC21vL",
+          "link": "https://drive.google.com/drive/folders/1NRofGPJIMNaweEOSIonP1X41eJtC21vL",
+          "arquivos": [],
+          "subpastas": []
+        },
+        {
+          "nome": "02 — COMPROVANTES DE PAGAMENTO",
+          "id": "1CDo2yaUkh74DWLvu_Mw7UWsep89A_qVX",
+          "link": "https://drive.google.com/drive/folders/1CDo2yaUkh74DWLvu_Mw7UWsep89A_qVX",
+          "arquivos": [
+            {
+              "nome": "Recibo UNIFEB — mensalidade jan-2027 — R$ 1.102,40 — pago em 26-10-2026 (Getnet crédito).pdf",
+              "id": "1aaxrcmavFfCc0HiaUupZYxcvTY2LNM4V",
+              "link": "https://drive.google.com/file/d/1aaxrcmavFfCc0HiaUupZYxcvTY2LNM4V/view?usp=drivesdk",
+              "mod": "2026-11-19",
+              "tipo": "application/pdf"
+            }
+          ],
+          "subpastas": []
+        },
+        {
+          "nome": "01 — MENSALIDADES",
+          "id": "1vx3936Wc-b7yuwsDqqff73cnSrcw3IQ8",
+          "link": "https://drive.google.com/drive/folders/1vx3936Wc-b7yuwsDqqff73cnSrcw3IQ8",
+          "arquivos": [
+            {
+              "nome": "Atalho — PAINEL DE HORAS E TRAJETÓRIA",
+              "id": "1oMvzk0VOlbGpAtiEIu2phlXfh3kHOSjq",
+              "link": "https://drive.google.com/file/d/1oMvzk0VOlbGpAtiEIu2phlXfh3kHOSjq/view?usp=drivesdk",
+              "mod": "2026-11-13",
+              "tipo": "application/vnd.google-apps.shortcut"
+            }
+          ],
+          "subpastas": []
+        }
+      ]
+    },
+    {
+      "nome": "09 — SEMESTRES CONCLUÍDOS",
+      "id": "1HyV_Q4vawGiIcjLa7gejDlSaa_iDjKLa",
+      "link": "https://drive.google.com/drive/folders/1HyV_Q4vawGiIcjLa7gejDlSaa_iDjKLa",
+      "arquivos": [
+        {
+          "nome": "09 · Semestres concluídos",
+          "id": "1i2mV_tLflgKkiKe0316Jz1yoL7522jEj_wOLESYbQZ0",
+          "link": "https://docs.google.com/spreadsheets/d/1i2mV_tLflgKkiKe0316Jz1yoL7522jEj_wOLESYbQZ0/edit?usp=drivesdk",
+          "mod": "2026-11-19",
+          "tipo": "application/vnd.google-apps.spreadsheet"
+        },
+        {
+          "nome": "Atalho — PAINEL DE HORAS E TRAJETÓRIA",
+          "id": "1GGjc2gRArYOBXsI-SHQIrmoNrhqODcZV",
+          "link": "https://drive.google.com/file/d/1GGjc2gRArYOBXsI-SHQIrmoNrhqODcZV/view?usp=drivesdk",
+          "mod": "2026-11-13",
+          "tipo": "application/vnd.google-apps.shortcut"
+        }
+      ],
+      "subpastas": [
+        {
+          "nome": "04 — ESTRUTURAS ANTIGAS",
+          "id": "1QAldpeit4QUYuTo0CYSjeRrRNVoi5Van",
+          "link": "https://drive.google.com/drive/folders/1QAldpeit4QUYuTo0CYSjeRrRNVoi5Van",
+          "arquivos": [
+            {
+              "nome": "PAINEL ACADÊMICO — versão original de 29/10 (substituída)",
+              "id": "1yEtvGIrgurcewa-16DYkZg2zbwIftj3a9Yz1EUT0HKA",
+              "link": "https://docs.google.com/document/d/1yEtvGIrgurcewa-16DYkZg2zbwIftj3a9Yz1EUT0HKA/edit?usp=drivesdk",
+              "mod": "2026-11-13",
+              "tipo": "application/vnd.google-apps.document"
+            }
+          ],
+          "subpastas": [
+            {
+              "nome": "06 — Microbiologia e Imunologia I",
+              "id": "1qSqOotlwjrfl4iCAurtQpaOL2C1jjc0R"
+            },
+            {
+              "nome": "03 — Histologia e Embriologia I",
+              "id": "1L535x_70g5GDpl4vv7Homuj9wdiQC5-f"
+            },
+            {
+              "nome": "01 — Anatomia I",
+              "id": "12KzM6Y-VhxDXq9uhgQCHMfSt-N8pAf_l"
+            },
+            {
+              "nome": "08 — Estágio Supervisionado — MISC I",
+              "id": "1sW5knx2ckV45qFKpMD9fNimgG1kh7uh7"
+            },
+            {
+              "nome": "07 — Sociologia e Antropologia dos Proc. de Saúde e Doença",
+              "id": "1aclJ-ZHVwFiGh0R7m_vuOjbrKpoI4oB4"
+            },
+            {
+              "nome": "05 — Psicologia Aplicada a Odontologia",
+              "id": "1vi4wn6yqkTjuC-A7OUtjCXTkjStIatlr"
+            },
+            {
+              "nome": "04 — Leitura e Redação Científicas",
+              "id": "1Zwi0T9Hg8kX0L6X8NJ6v12jhg3P5mHsC"
+            },
+            {
+              "nome": "02 — Bioquímica I",
+              "id": "1GdaPGwayj0T5e_W3dWxLtoJMRgER5W8X"
+            }
+          ]
+        },
+        {
+          "nome": "03 — DOCUMENTOS ARQUIVADOS",
+          "id": "1yGt3btFUpeLchdBZO-dyo_Mmv-6PxYXX",
+          "link": "https://drive.google.com/drive/folders/1yGt3btFUpeLchdBZO-dyo_Mmv-6PxYXX",
+          "arquivos": [],
+          "subpastas": []
+        },
+        {
+          "nome": "02 — TRABALHOS ANTIGOS",
+          "id": "1QscPd8IFquSS4yDFnrlymNa022dl_E-0",
+          "link": "https://drive.google.com/drive/folders/1QscPd8IFquSS4yDFnrlymNa022dl_E-0",
+          "arquivos": [],
+          "subpastas": []
+        },
+        {
+          "nome": "01 — SEMESTRES CONCLUÍDOS",
+          "id": "1AEG2itbUaTtQ0s3IuszaBVZPJSxPtwB2",
+          "link": "https://drive.google.com/drive/folders/1AEG2itbUaTtQ0s3IuszaBVZPJSxPtwB2",
+          "arquivos": [],
+          "subpastas": []
+        }
+      ]
+    },
+    {
+      "nome": "08 — ESTÁGIOS E CARREIRA",
+      "id": "1sSlzbMCxMFLOucAOX97gnmx8USO0qgO6",
+      "link": "https://drive.google.com/drive/folders/1sSlzbMCxMFLOucAOX97gnmx8USO0qgO6",
+      "arquivos": [
+        {
+          "nome": "08 · Estágios e carreira",
+          "id": "1gJOTgG8WwWTsayA-zrwb27WitiTIhWPtQeGWN4CcgR0",
+          "link": "https://docs.google.com/spreadsheets/d/1gJOTgG8WwWTsayA-zrwb27WitiTIhWPtQeGWN4CcgR0/edit?usp=drivesdk",
+          "mod": "2026-11-19",
+          "tipo": "application/vnd.google-apps.spreadsheet"
+        }
+      ],
+      "subpastas": [
+        {
+          "nome": "04 — COMPROVANTES",
+          "id": "1BOFCXpQg3KAkIvrCfjG8m-wuiRUXODeZ",
+          "link": "https://drive.google.com/drive/folders/1BOFCXpQg3KAkIvrCfjG8m-wuiRUXODeZ",
+          "arquivos": [],
+          "subpastas": []
+        },
+        {
+          "nome": "03 — RELATÓRIOS",
+          "id": "1Y6RCBn1YYg2J0gLCocpLPwtBWwe3js9J",
+          "link": "https://drive.google.com/drive/folders/1Y6RCBn1YYg2J0gLCocpLPwtBWwe3js9J",
+          "arquivos": [
+            {
+              "nome": "Atalho — PAINEL DE HORAS E TRAJETÓRIA",
+              "id": "1300x7D7V360VlU2tVm9GbTuYHjp0I2JX",
+              "link": "https://drive.google.com/file/d/1300x7D7V360VlU2tVm9GbTuYHjp0I2JX/view?usp=drivesdk",
+              "mod": "2026-11-13",
+              "tipo": "application/vnd.google-apps.shortcut"
+            },
+            {
+              "nome": "MODELO — Relatório de Práticas e Estágio",
+              "id": "1sL3y1PQmpBJRPW_MyN8qo7Q-GDCK0PSiHYCNslzUyvw",
+              "link": "https://docs.google.com/document/d/1sL3y1PQmpBJRPW_MyN8qo7Q-GDCK0PSiHYCNslzUyvw/edit?usp=drivesdk",
+              "mod": "2026-11-13",
+              "tipo": "application/vnd.google-apps.document"
+            }
+          ],
+          "subpastas": []
+        },
+        {
+          "nome": "02 — ATIVIDADES PRÁTICAS",
+          "id": "1zbguUEMW_jGWXP3qHt1H37ORVoQZaPKV",
+          "link": "https://drive.google.com/drive/folders/1zbguUEMW_jGWXP3qHt1H37ORVoQZaPKV",
+          "arquivos": [],
+          "subpastas": []
+        },
+        {
+          "nome": "01 — ORIENTAÇÕES",
+          "id": "1VzbJozscf1b7phUn3WAriNVvL4X8LBml",
+          "link": "https://drive.google.com/drive/folders/1VzbJozscf1b7phUn3WAriNVvL4X8LBml",
+          "arquivos": [],
+          "subpastas": []
+        }
+      ]
+    },
+    {
+      "nome": "07 — CERTIFICADOS E EVENTOS",
+      "id": "1jTGSUyxx3wJA9b0MxhX_EaF56QkuFfdM",
+      "link": "https://drive.google.com/drive/folders/1jTGSUyxx3wJA9b0MxhX_EaF56QkuFfdM",
+      "arquivos": [
+        {
+          "nome": "07 · Certificados e horas complementares",
+          "id": "1Ep9kcWLowdKgNGZWUH7bpVr3-alTGtv_LzvHt3GBT0I",
+          "link": "https://docs.google.com/spreadsheets/d/1Ep9kcWLowdKgNGZWUH7bpVr3-alTGtv_LzvHt3GBT0I/edit?usp=drivesdk",
+          "mod": "2026-11-19",
+          "tipo": "application/vnd.google-apps.spreadsheet"
+        }
+      ],
+      "subpastas": [
+        {
+          "nome": "07 — Controle de Horas Complementares",
+          "id": "1sY8UWVWJnawHIBlGSDYDwh0ONXFaZrLI",
+          "link": "https://drive.google.com/drive/folders/1sY8UWVWJnawHIBlGSDYDwh0ONXFaZrLI",
+          "arquivos": [
+            {
+              "nome": "Atalho — PAINEL DE HORAS E TRAJETÓRIA",
+              "id": "1PuAkX62Qx0Vr8NPhhY0lEQ1QZWjYHrfm",
+              "link": "https://drive.google.com/file/d/1PuAkX62Qx0Vr8NPhhY0lEQ1QZWjYHrfm/view?usp=drivesdk",
+              "mod": "2026-11-13",
+              "tipo": "application/vnd.google-apps.shortcut"
+            }
+          ],
+          "subpastas": []
+        },
+        {
+          "nome": "06 — Comprovantes e Declarações",
+          "id": "1V20mEtUjWTmogwmUKj22dcyY5xWZuSGN",
+          "link": "https://drive.google.com/drive/folders/1V20mEtUjWTmogwmUKj22dcyY5xWZuSGN",
+          "arquivos": [],
+          "subpastas": []
+        },
+        {
+          "nome": "05 — Atividades Complementares",
+          "id": "1eSulHKxN9D7NAKq8Ot76NdqlJBvFSgD6",
+          "link": "https://drive.google.com/drive/folders/1eSulHKxN9D7NAKq8Ot76NdqlJBvFSgD6",
+          "arquivos": [],
+          "subpastas": []
+        },
+        {
+          "nome": "04 — Certificados",
+          "id": "1uodwQuyTP9Kip_t528vJU4fIdBtfaHlr",
+          "link": "https://drive.google.com/drive/folders/1uodwQuyTP9Kip_t528vJU4fIdBtfaHlr",
+          "arquivos": [],
+          "subpastas": []
+        },
+        {
+          "nome": "03 — Cursos e Capacitações",
+          "id": "1Osa9f02rnqyB9iPnU1cwuX6AInbQKqRk",
+          "link": "https://drive.google.com/drive/folders/1Osa9f02rnqyB9iPnU1cwuX6AInbQKqRk",
+          "arquivos": [],
+          "subpastas": []
+        },
+        {
+          "nome": "02 — Palestras e Workshops",
+          "id": "1M6U2hpVXkGKQOTew2cUo9R58wJSrwxBE",
+          "link": "https://drive.google.com/drive/folders/1M6U2hpVXkGKQOTew2cUo9R58wJSrwxBE",
+          "arquivos": [],
+          "subpastas": []
+        },
+        {
+          "nome": "01 — Congressos e Simpósios",
+          "id": "1YOmMGGS11Vn_KsEQs1HZO_xjcLkNpFgc",
+          "link": "https://drive.google.com/drive/folders/1YOmMGGS11Vn_KsEQs1HZO_xjcLkNpFgc",
+          "arquivos": [],
+          "subpastas": []
+        }
+      ]
+    },
+    {
+      "nome": "06 — LABORATÓRIOS E CLÍNICA",
+      "id": "1S2wGNJ_U_5ycEn5Qyo804h7G-dSpJ3t9",
+      "link": "https://drive.google.com/drive/folders/1S2wGNJ_U_5ycEn5Qyo804h7G-dSpJ3t9",
+      "arquivos": [
+        {
+          "nome": "06 · Laboratório e clínica",
+          "id": "1CWcGf8HWUY6ZDVGv6GqZe4QGnLISkd2qtlUvlAiNRbw",
+          "link": "https://docs.google.com/spreadsheets/d/1CWcGf8HWUY6ZDVGv6GqZe4QGnLISkd2qtlUvlAiNRbw/edit?usp=drivesdk",
+          "mod": "2026-11-19",
+          "tipo": "application/vnd.google-apps.spreadsheet"
+        }
+      ],
+      "subpastas": [
+        {
+          "nome": "07 — Relatórios de Práticas",
+          "id": "1U57qaJiIUgpPDn4wF_OLMDFc-l3KsaSr",
+          "link": "https://drive.google.com/drive/folders/1U57qaJiIUgpPDn4wF_OLMDFc-l3KsaSr",
+          "arquivos": [],
+          "subpastas": []
+        },
+        {
+          "nome": "06 — Avaliações Práticas",
+          "id": "1x2QPFVKl93LL1xsfmDQ6jSOUCkb4Q_eJ",
+          "link": "https://drive.google.com/drive/folders/1x2QPFVKl93LL1xsfmDQ6jSOUCkb4Q_eJ",
+          "arquivos": [],
+          "subpastas": []
+        },
+        {
+          "nome": "05 — Protocolos e Procedimentos",
+          "id": "1nN3gSnXWIPq0svnR8pKibPX0ChgCnoYt",
+          "link": "https://drive.google.com/drive/folders/1nN3gSnXWIPq0svnR8pKibPX0ChgCnoYt",
+          "arquivos": [],
+          "subpastas": []
+        },
+        {
+          "nome": "04 — Biossegurança",
+          "id": "1q1rU79xGWMJTOIxeRSe_q5xJTf8YA3gn",
+          "link": "https://drive.google.com/drive/folders/1q1rU79xGWMJTOIxeRSe_q5xJTf8YA3gn",
+          "arquivos": [],
+          "subpastas": []
+        },
+        {
+          "nome": "03 — Materiais e Instrumentais",
+          "id": "1MM4zHRKZ5_L4PRVSw1PXiQbogAzumUPN",
+          "link": "https://drive.google.com/drive/folders/1MM4zHRKZ5_L4PRVSw1PXiQbogAzumUPN",
+          "arquivos": [],
+          "subpastas": []
+        },
+        {
+          "nome": "02 — Aulas Práticas",
+          "id": "1gdtuAB3itN33swZRmLcwK5sU1PizNc1-",
+          "link": "https://drive.google.com/drive/folders/1gdtuAB3itN33swZRmLcwK5sU1PizNc1-",
+          "arquivos": [],
+          "subpastas": []
+        },
+        {
+          "nome": "01 — Orientações dos Laboratórios",
+          "id": "1a5IOO5BS6evzFQJHlicgcRNWM7lh-nGh",
+          "link": "https://drive.google.com/drive/folders/1a5IOO5BS6evzFQJHlicgcRNWM7lh-nGh",
+          "arquivos": [],
+          "subpastas": []
+        }
+      ]
+    },
+    {
+      "nome": "05 — BIBLIOTECA DIGITAL",
+      "id": "1tJg7T49xUKPeMKxA3X13CQo4xZ-gidWG",
+      "link": "https://drive.google.com/drive/folders/1tJg7T49xUKPeMKxA3X13CQo4xZ-gidWG",
+      "arquivos": [
+        {
+          "nome": "05 · Biblioteca de odontologia",
+          "id": "1Y_DQe3HHLdDPOQfJFZsEnU-CK_hZJBRdw9ZDnjrT01A",
+          "link": "https://docs.google.com/spreadsheets/d/1Y_DQe3HHLdDPOQfJFZsEnU-CK_hZJBRdw9ZDnjrT01A/edit?usp=drivesdk",
+          "mod": "2026-11-19",
+          "tipo": "application/vnd.google-apps.spreadsheet"
+        },
+        {
+          "nome": "CATÁLOGO DA BIBLIOTECA DIGITAL",
+          "id": "1NhSEvVNlA6hIHRKqiV8s_gNGKCxvW12viQOk9RjS1zs",
+          "link": "https://docs.google.com/spreadsheets/d/1NhSEvVNlA6hIHRKqiV8s_gNGKCxvW12viQOk9RjS1zs/edit?usp=drivesdk",
+          "mod": "2026-11-13",
+          "tipo": "application/vnd.google-apps.spreadsheet"
+        }
+      ],
+      "subpastas": [
+        {
+          "nome": "07 — Referências Bibliográficas",
+          "id": "14J7YnGeg-IKHt2twyQLOd_85H8rRTiTi",
+          "link": "https://drive.google.com/drive/folders/14J7YnGeg-IKHt2twyQLOd_85H8rRTiTi",
+          "arquivos": [],
+          "subpastas": []
+        },
+        {
+          "nome": "06 — Atlas e Materiais Visuais",
+          "id": "1ncFpCsFseKuvKhBqmcstqPAjCtIz2fyP",
+          "link": "https://drive.google.com/drive/folders/1ncFpCsFseKuvKhBqmcstqPAjCtIz2fyP",
+          "arquivos": [],
+          "subpastas": []
+        },
+        {
+          "nome": "05 — Manuais e Protocolos",
+          "id": "1xkXIzrKsPmwU2O7rkI7KHE4BQXwMRmau",
+          "link": "https://drive.google.com/drive/folders/1xkXIzrKsPmwU2O7rkI7KHE4BQXwMRmau",
+          "arquivos": [],
+          "subpastas": []
+        },
+        {
+          "nome": "04 — Revistas e Publicações",
+          "id": "1SDo-qlu6wpF3LDjstgmL54_d-DX5oFuR",
+          "link": "https://drive.google.com/drive/folders/1SDo-qlu6wpF3LDjstgmL54_d-DX5oFuR",
+          "arquivos": [],
+          "subpastas": []
+        },
+        {
+          "nome": "03 — Artigos Científicos",
+          "id": "1pO6hnTxC7j6LJPIQU4NzhzeQv7WeYDah",
+          "link": "https://drive.google.com/drive/folders/1pO6hnTxC7j6LJPIQU4NzhzeQv7WeYDah",
+          "arquivos": [],
+          "subpastas": []
+        },
+        {
+          "nome": "02 — Anatomia e Histologia",
+          "id": "11dAZky3oQG81KT2UBC-XezJWoSwYnuQT",
+          "link": "https://drive.google.com/drive/folders/11dAZky3oQG81KT2UBC-XezJWoSwYnuQT",
+          "arquivos": [],
+          "subpastas": []
+        },
+        {
+          "nome": "01 — Livros de Odontologia",
+          "id": "14Yiwt-UmyJzG6ky4vbiOzDNb4mXRmC4T",
+          "link": "https://drive.google.com/drive/folders/14Yiwt-UmyJzG6ky4vbiOzDNb4mXRmC4T",
+          "arquivos": [],
+          "subpastas": []
+        }
+      ]
+    },
+    {
+      "nome": "04 — TRABALHOS E SEMINÁRIOS",
+      "id": "1GWDHyuwLHqNq2Y-5rSpQf9Ba3TKqAu3u",
+      "link": "https://drive.google.com/drive/folders/1GWDHyuwLHqNq2Y-5rSpQf9Ba3TKqAu3u",
+      "arquivos": [
+        {
+          "nome": "04 · Trabalhos e seminários",
+          "id": "1d31cEz9GUTLLeLaHa9F1tJS01FLcfB0MJbegR3KBLZQ",
+          "link": "https://docs.google.com/spreadsheets/d/1d31cEz9GUTLLeLaHa9F1tJS01FLcfB0MJbegR3KBLZQ/edit?usp=drivesdk",
+          "mod": "2026-11-19",
+          "tipo": "application/vnd.google-apps.spreadsheet"
+        },
+        {
+          "nome": "GERENCIADOR DE TRABALHOS ACADÊMICOS",
+          "id": "1KS8Fdo5vpeW0nVB5zzd8Z4n9S1GTIl4CdmKDlSbIqxY",
+          "link": "https://docs.google.com/spreadsheets/d/1KS8Fdo5vpeW0nVB5zzd8Z4n9S1GTIl4CdmKDlSbIqxY/edit?usp=drivesdk",
+          "mod": "2026-11-13",
+          "tipo": "application/vnd.google-apps.spreadsheet"
+        }
+      ],
+      "subpastas": [
+        {
+          "nome": "07 — Trabalhos Entregues",
+          "id": "1hRn83iYTC7gvPucWxJMnXoCre-3sYlPg",
+          "link": "https://drive.google.com/drive/folders/1hRn83iYTC7gvPucWxJMnXoCre-3sYlPg",
+          "arquivos": [],
+          "subpastas": []
+        },
+        {
+          "nome": "06 — Pesquisas Científicas",
+          "id": "1XAzZGzKnY8XQgsKZozmbXMFVfyTjyOru",
+          "link": "https://drive.google.com/drive/folders/1XAzZGzKnY8XQgsKZozmbXMFVfyTjyOru",
+          "arquivos": [],
+          "subpastas": []
+        },
+        {
+          "nome": "05 — Projetos Integradores",
+          "id": "1wTryVHJ5uAQfbby6zKLTvOTuwUxtgXFK",
+          "link": "https://drive.google.com/drive/folders/1wTryVHJ5uAQfbby6zKLTvOTuwUxtgXFK",
+          "arquivos": [],
+          "subpastas": []
+        },
+        {
+          "nome": "04 — Relatórios Acadêmicos",
+          "id": "1jUi2xRd10vFm6-hISKrAC_8QZ_4fTAbY",
+          "link": "https://drive.google.com/drive/folders/1jUi2xRd10vFm6-hISKrAC_8QZ_4fTAbY",
+          "arquivos": [],
+          "subpastas": []
+        },
+        {
+          "nome": "03 — Seminários e Apresentações",
+          "id": "1wSJd6bz0kYZSqxtSV0XEuYO2fknzLDIu",
+          "link": "https://drive.google.com/drive/folders/1wSJd6bz0kYZSqxtSV0XEuYO2fknzLDIu",
+          "arquivos": [
+            {
+              "nome": "MODELO — Seminário e Apresentação",
+              "id": "17UZ1v9kOEgfSpNv_Ux3Kq3YmcRmtfGDptn1VnPNjC30",
+              "link": "https://docs.google.com/document/d/17UZ1v9kOEgfSpNv_Ux3Kq3YmcRmtfGDptn1VnPNjC30/edit?usp=drivesdk",
+              "mod": "2026-11-13",
+              "tipo": "application/vnd.google-apps.document"
+            }
+          ],
+          "subpastas": []
+        },
+        {
+          "nome": "02 — Trabalhos em Grupo",
+          "id": "1OvVjGze4B5y0uo3d4UJq1kPTYtDyd7CQ",
+          "link": "https://drive.google.com/drive/folders/1OvVjGze4B5y0uo3d4UJq1kPTYtDyd7CQ",
+          "arquivos": [],
+          "subpastas": []
+        },
+        {
+          "nome": "01 — Trabalhos Individuais",
+          "id": "1Li6Vy-eg1XK4sxqOt_cUQfyMtRnR-51T",
+          "link": "https://drive.google.com/drive/folders/1Li6Vy-eg1XK4sxqOt_cUQfyMtRnR-51T",
+          "arquivos": [],
+          "subpastas": []
+        }
+      ]
+    },
+    {
+      "nome": "03 — PROVAS E REVISÕES",
+      "id": "1GMGRAAYUr832xokDm4PBjjk13NkS9isw",
+      "link": "https://drive.google.com/drive/folders/1GMGRAAYUr832xokDm4PBjjk13NkS9isw",
+      "arquivos": [
+        {
+          "nome": "03 · Provas e revisões",
+          "id": "1DnXG9DzUAwpol3lsXlVuM1NITueCmUUtLrDi9yD0mNE",
+          "link": "https://docs.google.com/spreadsheets/d/1DnXG9DzUAwpol3lsXlVuM1NITueCmUUtLrDi9yD0mNE/edit?usp=drivesdk",
+          "mod": "2026-11-19",
+          "tipo": "application/vnd.google-apps.spreadsheet"
+        }
+      ],
+      "subpastas": [
+        {
+          "nome": "09 — Conteúdos para Estudar",
+          "id": "1pwZnGRhuRGbAbxjTvzR-rEybor95h7D-",
+          "link": "https://drive.google.com/drive/folders/1pwZnGRhuRGbAbxjTvzR-rEybor95h7D-",
+          "arquivos": [],
+          "subpastas": []
+        },
+        {
+          "nome": "08 — Planejamento de Estudos",
+          "id": "19S87Cq4Xmcvyy3zfOTypR_YglyhKWkvm",
+          "link": "https://drive.google.com/drive/folders/19S87Cq4Xmcvyy3zfOTypR_YglyhKWkvm",
+          "arquivos": [],
+          "subpastas": []
+        },
+        {
+          "nome": "07 — Desempenho e Notas",
+          "id": "1fSi7_mTOM9nqtqIE46h4Ma1bxyCTulih",
+          "link": "https://drive.google.com/drive/folders/1fSi7_mTOM9nqtqIE46h4Ma1bxyCTulih",
+          "arquivos": [],
+          "subpastas": []
+        },
+        {
+          "nome": "06 — Dúvidas e Conteúdos Pendentes",
+          "id": "1OxZT-ZYnyjw500jlcZcNMZO0wR0KO0au",
+          "link": "https://drive.google.com/drive/folders/1OxZT-ZYnyjw500jlcZcNMZO0wR0KO0au",
+          "arquivos": [],
+          "subpastas": []
+        },
+        {
+          "nome": "05 — Revisões para Provas",
+          "id": "1OjjKHDm57RgTU0tft98N86u6d1lh3Uvp",
+          "link": "https://drive.google.com/drive/folders/1OjjKHDm57RgTU0tft98N86u6d1lh3Uvp",
+          "arquivos": [],
+          "subpastas": []
+        },
+        {
+          "nome": "04 — Banco de Questões",
+          "id": "1XDgg58IX_yCOoVj7SY7O7WiwugjTZawD",
+          "link": "https://drive.google.com/drive/folders/1XDgg58IX_yCOoVj7SY7O7WiwugjTZawD",
+          "arquivos": [],
+          "subpastas": []
+        },
+        {
+          "nome": "03 — Simulados",
+          "id": "1ih5EzquYLZcPzehKyUmBy-8zDDlNqNi_",
+          "link": "https://drive.google.com/drive/folders/1ih5EzquYLZcPzehKyUmBy-8zDDlNqNi_",
+          "arquivos": [],
+          "subpastas": []
+        },
+        {
+          "nome": "02 — Provas por Disciplina",
+          "id": "174UWvlagVK7UMfJYsyL7HGJwZBegnR8Z",
+          "link": "https://drive.google.com/drive/folders/174UWvlagVK7UMfJYsyL7HGJwZBegnR8Z",
+          "arquivos": [],
+          "subpastas": []
+        },
+        {
+          "nome": "01 — Calendário de Avaliações",
+          "id": "1ufUH8cuIgcZ6Gz_kr3jU74E3iTJWs-S0",
+          "link": "https://drive.google.com/drive/folders/1ufUH8cuIgcZ6Gz_kr3jU74E3iTJWs-S0",
+          "arquivos": [
+            {
+              "nome": "CALENDÁRIO DE PROVAS E REVISÕES — ODONTOLOGIA",
+              "id": "1NQAvRpwHXfpAxYlLS_-6gpuij1G7tPCn9Q5XlwA7_xM",
+              "link": "https://docs.google.com/spreadsheets/d/1NQAvRpwHXfpAxYlLS_-6gpuij1G7tPCn9Q5XlwA7_xM/edit?usp=drivesdk",
+              "mod": "2026-11-13",
+              "tipo": "application/vnd.google-apps.spreadsheet"
+            }
+          ],
+          "subpastas": []
+        }
+      ]
+    },
+    {
+      "nome": "02 — SEMESTRE ATUAL",
+      "id": "1JvNf1ydqcLdaw00O7lqS1MOT3o0xWZ1v",
+      "link": "https://drive.google.com/drive/folders/1JvNf1ydqcLdaw00O7lqS1MOT3o0xWZ1v",
+      "arquivos": [
+        {
+          "nome": "02 · Semestre atual — disciplinas e notas",
+          "id": "1Q1dHWPHMjN3lXyegZ-Vol2GV6hpf95mO3gIUe1wJFmA",
+          "link": "https://docs.google.com/spreadsheets/d/1Q1dHWPHMjN3lXyegZ-Vol2GV6hpf95mO3gIUe1wJFmA/edit?usp=drivesdk",
+          "mod": "2026-11-19",
+          "tipo": "application/vnd.google-apps.spreadsheet"
+        }
+      ],
+      "subpastas": [
+        {
+          "nome": "01 — Disciplinas do 1º período",
+          "id": "1sDet3ij7ZAEKFK-XjLj3zAWz5UTb1g-I",
+          "link": "https://drive.google.com/drive/folders/1sDet3ij7ZAEKFK-XjLj3zAWz5UTb1g-I",
+          "arquivos": [],
+          "subpastas": [
+            {
+              "nome": "05 — Microbiologia e Imunologia",
+              "id": "1BMuUfmea3V_gWk8MrUCdK-NQpa2XCPr5"
+            },
+            {
+              "nome": "02 — Biologia Celular, Histologia e Embriologia",
+              "id": "1cDfAiHlKHG-sIEaRCM9GlFuGZu75L8Eo"
+            },
+            {
+              "nome": "01 — Anatomia Humana",
+              "id": "1E-DIBkIplDo-7Fnub5So9gJXEucbXJSG"
+            },
+            {
+              "nome": "04 — Epidemiologia e Saúde Pública",
+              "id": "10Y_FsJZTaNSGHoii6mrPFIu2CHOqFCcB"
+            },
+            {
+              "nome": "03 — Biologia Molecular e Genética",
+              "id": "1ec5VVreaN3HpbbPKgD9Q3qDiA1OTyk2D"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "01 — MATRÍCULA E DOCUMENTOS",
+      "id": "1e2zTcpcJrlPfytuCyUgE5JmCT9G2B_Ss",
+      "link": "https://drive.google.com/drive/folders/1e2zTcpcJrlPfytuCyUgE5JmCT9G2B_Ss",
+      "arquivos": [
+        {
+          "nome": "01 · Matrícula — documentos e pendências",
+          "id": "1cJuHeQOZoCvCouPHA8eNes4wtvnbPjCz5aWQDOs-clo",
+          "link": "https://docs.google.com/spreadsheets/d/1cJuHeQOZoCvCouPHA8eNes4wtvnbPjCz5aWQDOs-clo/edit?usp=drivesdk",
+          "mod": "2026-11-19",
+          "tipo": "application/vnd.google-apps.spreadsheet"
+        }
+      ],
+      "subpastas": [
+        {
+          "nome": "06 — HISTÓRICO ACADÊMICO",
+          "id": "10mFGPYZC0wFIAuBJ-I3w8Uu68QOoX0j_",
+          "link": "https://drive.google.com/drive/folders/10mFGPYZC0wFIAuBJ-I3w8Uu68QOoX0j_",
+          "arquivos": [],
+          "subpastas": []
+        },
+        {
+          "nome": "05 — DOCUMENTOS INSTITUCIONAIS",
+          "id": "150tXmOtR9P40ftPBQdW-xJzEctqtBiGc",
+          "link": "https://drive.google.com/drive/folders/150tXmOtR9P40ftPBQdW-xJzEctqtBiGc",
+          "arquivos": [
+            {
+              "nome": "Atalho — pasta FACULDADE (materiais e matriz curricular)",
+              "id": "1Airrtn7Ku_H671Xe37ZoUrN-6S1DdvfK",
+              "link": "https://drive.google.com/file/d/1Airrtn7Ku_H671Xe37ZoUrN-6S1DdvfK/view?usp=drivesdk",
+              "mod": "2026-11-13",
+              "tipo": "application/vnd.google-apps.shortcut"
+            },
+            {
+              "nome": "Atalho — Estrutura curricular do curso (PDF de 24/10)",
+              "id": "1DZq5fnNv-jT8BcX9wMfXwtG3qByaFFGC",
+              "link": "https://drive.google.com/file/d/1DZq5fnNv-jT8BcX9wMfXwtG3qByaFFGC/view?usp=drivesdk",
+              "mod": "2026-11-13",
+              "tipo": "application/vnd.google-apps.shortcut"
+            }
+          ],
+          "subpastas": []
+        },
+        {
+          "nome": "04 — DECLARAÇÕES",
+          "id": "1tYvkgQhaauG6CgNM6d6B-sLAuL-7ivuG",
+          "link": "https://drive.google.com/drive/folders/1tYvkgQhaauG6CgNM6d6B-sLAuL-7ivuG",
+          "arquivos": [],
+          "subpastas": []
+        },
+        {
+          "nome": "03 — CONTRATO E COMPROVANTES",
+          "id": "1rkRmaRhMNjMg6Ff958nju_Yxy_6LWmeg",
+          "link": "https://drive.google.com/drive/folders/1rkRmaRhMNjMg6Ff958nju_Yxy_6LWmeg",
+          "arquivos": [
+            {
+              "nome": "Resumo do contrato — aumento da mensalidade (cláusula 5.8).pdf",
+              "id": "143sJ386tIi6uLJs_IjvitArobdVdITs5",
+              "link": "https://drive.google.com/file/d/143sJ386tIi6uLJs_IjvitArobdVdITs5/view?usp=drivesdk",
+              "mod": "2026-12-01",
+              "tipo": "application/pdf"
+            },
+            {
+              "nome": "Contrato UNIFEB 228519 — Odontologia 2027-1 — assinado 26-10-2026.pdf",
+              "id": "1BWD28WhpguNI-yoOKsYQR-kJW2TrNNcj",
+              "link": "https://drive.google.com/file/d/1BWD28WhpguNI-yoOKsYQR-kJW2TrNNcj/view?usp=drivesdk",
+              "mod": "2026-11-19",
+              "tipo": "application/pdf"
+            }
+          ],
+          "subpastas": []
+        },
+        {
+          "nome": "02 — DOCUMENTOS DE MATRÍCULA",
+          "id": "1KZwMoO52f1D4B3t1cJS0EuXk1HUw6q16",
+          "link": "https://drive.google.com/drive/folders/1KZwMoO52f1D4B3t1cJS0EuXk1HUw6q16",
+          "arquivos": [],
+          "subpastas": [
+            {
+              "nome": "02 — Processo seletivo UNIFAFIBE 2027",
+              "id": "1HMgxsvEpkSMaCEORkJAHfeQZBkSAZ04X"
+            },
+            {
+              "nome": "01 — Processo seletivo UNIFEB 2027",
+              "id": "13OP9YcHPdsu21LeUPHgLnlFrH32xy4jL"
+            }
+          ]
+        },
+        {
+          "nome": "01 — DOCUMENTOS PESSOAIS",
+          "id": "11OnTlbos0IqGAcBX6xt5anVeVQB9Cm9a",
+          "link": "https://drive.google.com/drive/folders/11OnTlbos0IqGAcBX6xt5anVeVQB9Cm9a",
+          "arquivos": [],
+          "subpastas": []
+        }
+      ]
+    },
+    {
+      "nome": "00 — CENTRAL ACADÊMICA",
+      "id": "1XlVO3ZAezJC59w5T07H2mXWr4Cf42CQH",
+      "link": "https://drive.google.com/drive/folders/1XlVO3ZAezJC59w5T07H2mXWr4Cf42CQH",
+      "arquivos": [
+        {
+          "nome": "00 · Painel geral — Central Acadêmica",
+          "id": "1jptrtmNh2OrPDYu0GYOSl-89tm5bpw--bnoNnaOE9Uk",
+          "link": "https://docs.google.com/spreadsheets/d/1jptrtmNh2OrPDYu0GYOSl-89tm5bpw--bnoNnaOE9Uk/edit?usp=drivesdk",
+          "mod": "2026-11-19",
+          "tipo": "application/vnd.google-apps.spreadsheet"
+        }
+      ],
+      "subpastas": [
+        {
+          "nome": "02 — CONTATOS E CANAIS OFICIAIS",
+          "id": "17eTlinYJ3VkvUh_6oPJkMzUeZd1cONzC",
+          "link": "https://drive.google.com/drive/folders/17eTlinYJ3VkvUh_6oPJkMzUeZd1cONzC",
+          "arquivos": [],
+          "subpastas": []
+        },
+        {
+          "nome": "07 — AUTOMAÇÕES",
+          "id": "1dOixqaYz5_aLzQtZNUzBpBPAqqyqS0Dq",
+          "link": "https://drive.google.com/drive/folders/1dOixqaYz5_aLzQtZNUzBpBPAqqyqS0Dq",
+          "arquivos": [
+            {
+              "nome": "CentralAcademica2027.gs",
+              "id": "16Zkq_g-zDnpZ5Bq73JUmAmLeFAzYOogK",
+              "link": "https://drive.google.com/file/d/16Zkq_g-zDnpZ5Bq73JUmAmLeFAzYOogK/view?usp=drivesdk",
+              "mod": "2026-11-13",
+              "tipo": "text/plain"
+            },
+            {
+              "nome": "AUTOMAÇÕES — CENTRAL ACADÊMICA (código Apps Script)",
+              "id": "1bNVQjygl9kPFr4U8Zz205Rn0_xbRYJqQBDGJSoWPn0A",
+              "link": "https://docs.google.com/document/d/1bNVQjygl9kPFr4U8Zz205Rn0_xbRYJqQBDGJSoWPn0A/edit?usp=drivesdk",
+              "mod": "2026-11-13",
+              "tipo": "application/vnd.google-apps.document"
+            }
+          ],
+          "subpastas": []
+        },
+        {
+          "nome": "06 — RELATÓRIOS ACADÊMICOS",
+          "id": "1a3rmIhQPC33eJvaVamzErtfQ3Xgpnglo",
+          "link": "https://drive.google.com/drive/folders/1a3rmIhQPC33eJvaVamzErtfQ3Xgpnglo",
+          "arquivos": [
+            {
+              "nome": "REGISTRO DE OPERAÇÕES — CENTRAL ACADÊMICA",
+              "id": "1GEXr8I-5neKL57KFbHXuFjd20RzIc3qTuwShbZ7NBJM",
+              "link": "https://docs.google.com/spreadsheets/d/1GEXr8I-5neKL57KFbHXuFjd20RzIc3qTuwShbZ7NBJM/edit?usp=drivesdk",
+              "mod": "2026-11-13",
+              "tipo": "application/vnd.google-apps.spreadsheet"
+            },
+            {
+              "nome": "RELATÓRIO DE IMPLANTAÇÃO — CENTRAL ACADÊMICA",
+              "id": "1M6sRZ5ew-OQ15wuQPMHvRYY-h5jXOVw27IWmzKVhKiE",
+              "link": "https://docs.google.com/document/d/1M6sRZ5ew-OQ15wuQPMHvRYY-h5jXOVw27IWmzKVhKiE/edit?usp=drivesdk",
+              "mod": "2026-11-13",
+              "tipo": "application/vnd.google-apps.document"
+            }
+          ],
+          "subpastas": []
+        },
+        {
+          "nome": "05 — CONTROLE DE PENDÊNCIAS",
+          "id": "1PxkQOTnPOKIwLGgYiQOAIlzowe3RlABh",
+          "link": "https://drive.google.com/drive/folders/1PxkQOTnPOKIwLGgYiQOAIlzowe3RlABh",
+          "arquivos": [
+            {
+              "nome": "CONTROLE DE DOCUMENTAÇÃO ACADÊMICA",
+              "id": "1uV5w7MY3eoHI4uBhr9zkAWcnQvW3pdQ4EepNPxWo2ZM",
+              "link": "https://docs.google.com/spreadsheets/d/1uV5w7MY3eoHI4uBhr9zkAWcnQvW3pdQ4EepNPxWo2ZM/edit?usp=drivesdk",
+              "mod": "2026-11-13",
+              "tipo": "application/vnd.google-apps.spreadsheet"
+            },
+            {
+              "nome": "PENDÊNCIAS E PRÓXIMOS PASSOS — 2027/1",
+              "id": "1CnMNEuFsJGveXsnMZ2xJv37H3ma5z1MfMdb-hfx4nlg",
+              "link": "https://docs.google.com/document/d/1CnMNEuFsJGveXsnMZ2xJv37H3ma5z1MfMdb-hfx4nlg/edit?usp=drivesdk",
+              "mod": "2026-11-13",
+              "tipo": "application/vnd.google-apps.document"
+            }
+          ],
+          "subpastas": []
+        },
+        {
+          "nome": "04 — CENTRAL DE ATIVIDADES",
+          "id": "1ZcEnLMcJCHDypkbf-aO7fwwhI9dj1uKv",
+          "link": "https://drive.google.com/drive/folders/1ZcEnLMcJCHDypkbf-aO7fwwhI9dj1uKv",
+          "arquivos": [
+            {
+              "nome": "CONTROLE GERAL DE ATIVIDADES — ODONTOLOGIA",
+              "id": "18PZsemrHiPzLxxwn2bGL-6qM4iJG95vEUZBQkIEjWRo",
+              "link": "https://docs.google.com/spreadsheets/d/18PZsemrHiPzLxxwn2bGL-6qM4iJG95vEUZBQkIEjWRo/edit?usp=drivesdk",
+              "mod": "2026-11-13",
+              "tipo": "application/vnd.google-apps.spreadsheet"
+            }
+          ],
+          "subpastas": []
+        },
+        {
+          "nome": "03 — HORÁRIOS",
+          "id": "1wojtGdIULzohF9MLjpiNQbJcmO5c3SuW",
+          "link": "https://drive.google.com/drive/folders/1wojtGdIULzohF9MLjpiNQbJcmO5c3SuW",
+          "arquivos": [
+            {
+              "nome": "PAINEL DE DISCIPLINAS E HORÁRIOS — 1º TERMO 2027/1",
+              "id": "1QwWOvuBNSV-zur6429p6ZkBv-WcbZwRUT1U4PUcBfB0",
+              "link": "https://docs.google.com/spreadsheets/d/1QwWOvuBNSV-zur6429p6ZkBv-WcbZwRUT1U4PUcBfB0/edit?usp=drivesdk",
+              "mod": "2026-11-13",
+              "tipo": "application/vnd.google-apps.spreadsheet"
+            }
+          ],
+          "subpastas": []
+        },
+        {
+          "nome": "02 — CALENDÁRIO ACADÊMICO",
+          "id": "1WpilgMkg2a5eYg_wpNY69UIG2PCyXLRP",
+          "link": "https://drive.google.com/drive/folders/1WpilgMkg2a5eYg_wpNY69UIG2PCyXLRP",
+          "arquivos": [],
+          "subpastas": []
+        },
+        {
+          "nome": "01 — PAINEL ACADÊMICO",
+          "id": "1TquWpkkIFBEoXRsk0jMgbl2HZXHRxA3J",
+          "link": "https://drive.google.com/drive/folders/1TquWpkkIFBEoXRsk0jMgbl2HZXHRxA3J",
+          "arquivos": [
+            {
+              "nome": "PAINEL DE HORAS E TRAJETÓRIA — ODONTOLOGIA 2027",
+              "id": "1tg1HPlK0dgLEOGH6Lz-B5wu8T_Dsxkv4SXB8sso92U0",
+              "link": "https://docs.google.com/spreadsheets/d/1tg1HPlK0dgLEOGH6Lz-B5wu8T_Dsxkv4SXB8sso92U0/edit?usp=drivesdk",
+              "mod": "2026-11-19",
+              "tipo": "application/vnd.google-apps.spreadsheet"
+            },
+            {
+              "nome": "PAINEL ACADÊMICO — SEMESTRE ATUAL",
+              "id": "1UUeVVpQzscaY_wFxjEwtTnkMrQk-PKtzTC8NtZBPsik",
+              "link": "https://docs.google.com/document/d/1UUeVVpQzscaY_wFxjEwtTnkMrQk-PKtzTC8NtZBPsik/edit?usp=drivesdk",
+              "mod": "2026-11-13",
+              "tipo": "application/vnd.google-apps.document"
+            }
+          ],
+          "subpastas": []
+        }
+      ]
     }
   ],
   "portal": {
@@ -2149,7 +1439,7 @@
     "faltas": "Nenhuma falta registrada",
     "desempenho": "Sem dados para o gráfico",
     "calendario": "Sem eventos de aula publicados",
-    "statusLeitura": "Pendente: leitura não atualizada em 05/12/2026 15:33; corpore.feb.br usa HTTP/porta 80, bloqueado pela rede do sandbox (apenas HTTPS/443). Última leitura bem-sucedida preservada; notas e faltas sem alteração.",
+    "statusLeitura": "Pendente: leitura não atualizada em 06/12/2026 15:34; corpore.feb.br usa HTTP/porta 80, bloqueado pela rede do sandbox (apenas HTTPS/443). Última leitura bem-sucedida preservada; notas e faltas sem alteração.",
     "ultimaLeituraBemSucedida": "19/11/2026 01:04"
   },
   "financeiroPastas": {
@@ -2383,6 +1673,6 @@
       "obs": "Pago adiantado em 26/10/2026 no crédito (Getnet). Recibo guardado no Drive."
     }
   ],
-  "agendaAtualizadaEm": "05/12/2026 15:33",
-  "agendaFonte": "Google Agenda consultada em 05/12/2026 15:33 (America/Sao_Paulo); API retornou zero eventos nos próximos 90 dias. Eventos acadêmicos publicados e agenda.ics existentes preservados."
+  "agendaAtualizadaEm": "06/12/2026 15:34",
+  "agendaFonte": "Google Calendar (janela de 90 dias; fuso America/Sao_Paulo)"
 }
